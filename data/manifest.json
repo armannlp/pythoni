@@ -1,0 +1,247 @@
+{
+  "version": "1.0.0",
+  "worlds": [
+    {
+      "id": "01-sequencing",
+      "number": 1,
+      "theme": "basics-meadow",
+      "themeCss": "data/worlds/01-sequencing/theme.css",
+      "accentHex": "#0f7a58",
+      "secondaryHex": "#b94a17",
+      "softHex": "#e2f2ea",
+      "borderHex": "#86c9ae",
+      "title": {
+        "en": "Basics Meadow",
+        "fa": "چمنزار پایه‌ها"
+      },
+      "concept": {
+        "en": "Execution Flow & Order (Sequencing)",
+        "fa": "ترتیب اجرا و توالی دستورها"
+      },
+      "summary": {
+        "en": "Guide literal-minded Robo-Panda from a cold kitchen oven through a mud-puddle maze to deliver a warm cookie to the sleepy Sloth.",
+        "fa": "به پاندا رباتی کمک کن از کنار فر سرد و پیچ‌درپیچِ چاله‌های گِلی بگذرد و یک کلوچه گرم را به تنبل خواب‌آلو برساند!"
+      },
+      "status": "active",
+      "levels": ["data/worlds/01-sequencing/01-sloth-cookie-quest.json"],
+      "badgeImage": "/src/assets/images/badge_basics_meadow_1798103519182.jpg"
+    },
+    {
+      "id": "02-decomposition",
+      "number": 2,
+      "theme": "space-cobalt",
+      "themeCss": "data/worlds/02-decomposition/theme.css",
+      "accentHex": "#1463a3",
+      "secondaryHex": "#bd2d46",
+      "softHex": "#e3eff9",
+      "borderHex": "#8ec0e8",
+      "title": {
+        "en": "Orbital Hangar",
+        "fa": "آشیانه مداری"
+      },
+      "concept": {
+        "en": "Task Modularization (Decomposition)",
+        "fa": "تقسیم کار بزرگ به بخش‌های کوچک"
+      },
+      "summary": {
+        "en": "Help Commander Astro-Cat decompose a giant Space Station Launch into 3 tidy, independent sub-modules: Assembly, Crew Prep, and Ignition.",
+        "fa": "به کاپیتان پیشی‌فضایی کمک کن پرتاب بزرگ ایستگاه فضایی را به ۳ بخش مرتب تقسیم کند: ساخت و سوخت‌گیری، آماده کردن فضانورد، و شمارش معکوس."
+      },
+      "status": "active",
+      "levels": ["data/worlds/02-decomposition/01-space-station-launch.json"],
+      "badgeImage": "/src/assets/images/badge_space_launch_1798104929265.jpg"
+    },
+    {
+      "id": "03-loops",
+      "number": 3,
+      "theme": "loop-lagoon",
+      "themeCss": "data/worlds/02-loops/theme.css",
+      "accentHex": "#1463a3",
+      "secondaryHex": "#bd2d46",
+      "softHex": "#e3eff9",
+      "borderHex": "#8ec0e8",
+      "title": {
+        "en": "Loop Lagoon",
+        "fa": "تالاب حلقه‌ها"
+      },
+      "concept": {
+        "en": "Patterns & Repetition (Loops)",
+        "fa": "الگوها و تکرار هوشمند (حلقه‌ها)"
+      },
+      "summary": {
+        "en": "Spot repeating steps and replace copy-paste lines with crisp Python for and while loops.",
+        "fa": "کارهای تکراری را پیدا کن و به‌جای نوشتن دوباره و دوباره، از حلقه‌های باحال پایتون استفاده کن!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "04-decisions",
+      "number": 4,
+      "theme": "decision-citadel",
+      "themeCss": "data/worlds/03-decisions/theme.css",
+      "accentHex": "#463a9c",
+      "secondaryHex": "#a16207",
+      "softHex": "#ebe9f9",
+      "borderHex": "#b2a8e8",
+      "title": {
+        "en": "Decision Citadel",
+        "fa": "قلعه تصمیم‌ها"
+      },
+      "concept": {
+        "en": "Choices & Conditions (If / Else)",
+        "fa": "انتخاب و شرط‌ها (اگر / وگرنه)"
+      },
+      "summary": {
+        "en": "Teach robots to check doors, puddles, and weather before choosing their next path.",
+        "fa": "به ربات‌ها یاد بده قبل از حرکت، درها، چاله‌ها و هوا را چک کنند و راه درست را انتخاب کنند."
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "05-variables",
+      "number": 5,
+      "theme": "basics-meadow",
+      "themeCss": "data/worlds/01-sequencing/theme.css",
+      "accentHex": "#0f7a58",
+      "secondaryHex": "#b94a17",
+      "softHex": "#e2f2ea",
+      "borderHex": "#86c9ae",
+      "title": {
+        "en": "Label Grove",
+        "fa": "بیشه برچسب‌ها"
+      },
+      "concept": {
+        "en": "Memory Boxes & State (Variables)",
+        "fa": "جعبه‌های حافظه (متغیرها)"
+      },
+      "summary": {
+        "en": "Store cookie counts, scores, and secret keys inside clearly named Python variables.",
+        "fa": "تعداد کلوچه‌ها، امتیازها و کلیدهای مخفی را توی جعبه‌هایی با اسم روشن نگه دار!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "06-functions",
+      "number": 6,
+      "theme": "function-foundry",
+      "themeCss": "data/worlds/04-functions/theme.css",
+      "accentHex": "#0f766e",
+      "secondaryHex": "#c24b16",
+      "softHex": "#e1f3f1",
+      "borderHex": "#82cbc5",
+      "title": {
+        "en": "Function Foundry",
+        "fa": "کارگاه دستورهای جادویی"
+      },
+      "concept": {
+        "en": "Custom Commands (Functions)",
+        "fa": "ساخت دستورهای خودت (تابع‌ها)"
+      },
+      "summary": {
+        "en": "Invent your own reusable Python recipes with inputs, outputs, and clean return values.",
+        "fa": "دستورهای پایتونی خودت را بساز که هر وقت خواستی دوباره از آن‌ها استفاده کنی!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "07-lists",
+      "number": 7,
+      "theme": "loop-lagoon",
+      "themeCss": "data/worlds/02-loops/theme.css",
+      "accentHex": "#1463a3",
+      "secondaryHex": "#bd2d46",
+      "softHex": "#e3eff9",
+      "borderHex": "#8ec0e8",
+      "title": {
+        "en": "Backpack Bay",
+        "fa": "خلیج کوله‌پشتی"
+      },
+      "concept": {
+        "en": "Ordered Collections (Lists)",
+        "fa": "فهرست‌های مرتب (لیست‌ها)"
+      },
+      "summary": {
+        "en": "Pack snacks, waypoints, and treasure clues into ordered lists and step through them by index.",
+        "fa": "خوراکی‌ها و سرنخ‌های گنج را توی فهرست‌های مرتب بچین و هر کدام را راحت پیدا کن!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "08-debugging",
+      "number": 8,
+      "theme": "decision-citadel",
+      "themeCss": "data/worlds/03-decisions/theme.css",
+      "accentHex": "#463a9c",
+      "secondaryHex": "#a16207",
+      "softHex": "#ebe9f9",
+      "borderHex": "#b2a8e8",
+      "title": {
+        "en": "Bug Observatory",
+        "fa": "رصدخانه اشتباه‌ها"
+      },
+      "concept": {
+        "en": "Testing & Bug Hunting (Debugging)",
+        "fa": "آزمایش و پیدا کردن اشتباه‌ها (باگ)"
+      },
+      "summary": {
+        "en": "Read tracebacks like a detective, isolate broken lines, and fix sneaky logic bugs.",
+        "fa": "مثل یک کارآگاه خطاها را بخوان، خط خراب را پیدا کن و درستش کن!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "09-events",
+      "number": 9,
+      "theme": "basics-meadow",
+      "themeCss": "data/worlds/01-sequencing/theme.css",
+      "accentHex": "#0f7a58",
+      "secondaryHex": "#b94a17",
+      "softHex": "#e2f2ea",
+      "borderHex": "#86c9ae",
+      "title": {
+        "en": "Signal Ridge",
+        "fa": "تپه نشانه‌ها"
+      },
+      "concept": {
+        "en": "Interactive Events & State Machines",
+        "fa": "اتفاق‌ها و حالت‌های هوشمند"
+      },
+      "summary": {
+        "en": "React to button clicks, sensors, and timers without losing track of program state.",
+        "fa": "به فشار دادن دکمه‌ها، حسگرها و زمان‌سنج‌ها جواب هوشمند بده!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    },
+    {
+      "id": "10-capstone",
+      "number": 10,
+      "theme": "function-foundry",
+      "themeCss": "data/worlds/04-functions/theme.css",
+      "accentHex": "#0f766e",
+      "secondaryHex": "#c24b16",
+      "softHex": "#e1f3f1",
+      "borderHex": "#82cbc5",
+      "title": {
+        "en": "Grand Workshop",
+        "fa": "کارگاه بزرگ پایانی"
+      },
+      "concept": {
+        "en": "Algorithmic Design Capstone",
+        "fa": "پروژه آخر بازی‌سازی"
+      },
+      "summary": {
+        "en": "Combine sequencing, loops, conditions, functions, and lists to build a full mini-game in Python.",
+        "fa": "همه چیزهایی را که یاد گرفتی کنار هم بگذار و یک بازی کوتاه و کامل در پایتون بساز!"
+      },
+      "status": "coming-soon",
+      "levels": []
+    }
+  ]
+}

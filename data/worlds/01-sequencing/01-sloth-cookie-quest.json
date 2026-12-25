@@ -1,0 +1,1725 @@
+{
+  "id": "01-sloth-cookie-quest",
+  "worldId": "01-sequencing",
+  "worldNumber": 1,
+  "theme": "basics-meadow",
+  "title": {
+    "en": "Execution Flow & Order (Sequencing)",
+    "fa": "ترتیب اجرا و توالی دستورها"
+  },
+  "description": {
+    "en": "Computers follow instructions 100% literally, one line after another. Learn how exact order and prerequisite steps prevent silly robot bugs.",
+    "fa": "رایانه‌ها دستورها را صددرصد دقیق و خط‌به‌خط اجرا می‌کنند. یاد بگیرید چگونه ترتیب درست و پیش‌نیازها از خطاهای خنده‌دار ربات جلوگیری می‌کنند."
+  },
+  "mainChallenge": {
+    "id": "world-1-main-sloth-cookie",
+    "points": 100,
+    "simulatorType": "robo-panda",
+    "heroImage": "/src/assets/images/hero_robo_panda_sloth_1798103520310.jpg",
+    "victoryImage": "/src/assets/images/sloth_cookie_victory_1798103521393.jpg",
+    "badgeImage": "/src/assets/images/badge_basics_meadow_1798103519182.jpg",
+    "badgeTitle": {
+      "en": "Golden Sequence Keeper",
+      "fa": "نشان طلایی نگهبان ترتیب"
+    },
+    "title": {
+      "en": "The Sloth Cookie Delivery Quest",
+      "fa": "مأموریت رساندن کلوچه به تنبل"
+    },
+    "subtitle": {
+      "en": "Write a glitch-free 10-step Python sequence for literal-minded Robo-Panda.",
+      "fa": "یک برنامه ۱۰ مرحله‌ای بی‌نقص به پایتون بنویس تا پاندا رباتی بدون خطا کلوچه را برساند."
+    },
+    "scenario": {
+      "en": "Robo-Panda is a literal helper robot. It cannot guess what you forgot! Putting dough in a cold oven leaves it raw, touching a hot tray without mitts burns its paws, walking into a locked door bonks its nose, and stepping on B3 lands in a mud puddle.",
+      "fa": "پاندا رباتی یک ربات کمکی بسیار دقیق است و نمی‌تواند حدس بزند چه چیزی را فراموش کرده‌اید! گذاشتن خمیر در فر سرد باعث نپخته ماندن آن می‌شود، برداشتن سینی داغ بدون دستکش دستش را می‌سوزاند، رفتن به سمت در قفل‌شده به در می‌کوبد و رفتن روی خانه B3 او را به چاله گل می‌اندازد."
+    },
+    "goal": {
+      "en": "Bake the cookie, put on oven mitts, take it out, unlock and open the kitchen door, walk to A2 to pick up the Gate Key, dodge the mud at B3 via A4 → C4 → C3, unlock the gate at D3, and deliver the cookie to the Sloth at D4!",
+      "fa": "فر را روشن کن، کلوچه را بپزید، دستکش فر بپوشید، سینی را بیرون بیاورید، قفل در آشپزخانه را باز کرده و در را باز کن، به خانه A2 برو و کلید دروازه را بردار، از مسیر A4 → C4 → C3 چاله گل B3 را دور بزن، دروازه D3 را با کلید باز کن و کلوچه را روی D4 به تنبل ببده!"
+    },
+    "hint": {
+      "en": "Start in the kitchen: turn_on_oven(), bake_cookie(), put_on_mitts(), take_cookie(), unlock_door(), open_door(). Then exit onto A1 and navigate around B3 to grab the key at A2 before unlocking D3!",
+      "fa": "از آشپزخانه شروع کن: turn_on_oven()، bake_cookie()، put_on_mitts()، take_cookie()، unlock_door()، open_door(). سپس وارد A1 شو، کلید A2 را بردار، چاله گل B3 را از بالا دور بزن و قبل از D4 دروازه D3 را باز کن!"
+    },
+    "starterCode": "# Robo-Panda's 10-step Cookie Delivery Quest!\n# Fix the missing steps and dodge the mud at B3.\nturn_on_oven()\nbake_cookie()\nput_on_mitts()\ntake_cookie()\nunlock_door()\nopen_door()\n# Now exit onto A1, grab the key at A2, dodge B3, unlock D3, deliver at D4!\nmove_to(\"A2\")\npick_up_key()\n",
+    "solutionCode": "# Complete glitch-free 10-step sequence!\nturn_on_oven()\nbake_cookie()\nput_on_mitts()\ntake_cookie()\nunlock_door()\nopen_door()\nmove_to(\"A2\")\npick_up_key()\nmove_to(\"A4\")\nmove_to(\"C4\")\nmove_to(\"C3\")\nunlock_gate(\"D3\")\nmove_to(\"D3\")\nmove_to(\"D4\")\ndeliver_cookie()",
+    "astRules": {
+      "requiredCalls": [
+        "turn_on_oven",
+        "bake_cookie",
+        "put_on_mitts",
+        "take_cookie",
+        "unlock_door",
+        "open_door",
+        "pick_up_key",
+        "unlock_gate",
+        "deliver_cookie"
+      ],
+      "requiredCallOrder": [
+        "turn_on_oven",
+        "bake_cookie",
+        "put_on_mitts",
+        "take_cookie",
+        "unlock_door",
+        "open_door",
+        "pick_up_key",
+        "unlock_gate",
+        "deliver_cookie"
+      ],
+      "minLines": 10
+    }
+  },
+  "questions": [
+    {
+      "id": "w1-q01",
+      "number": 1,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Sequences & Physical Order",
+        "fa": "ترتیب‌های روزمره و دنیای واقعی"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "order",
+      "prompt": {
+        "en": "Put these three morning actions in the correct order from FIRST to LAST:",
+        "fa": "این سه کار صبحگاهی را از اولین تا آخرین مرحله به ترتیب درست بچینید:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Tie shoelaces",
+            "fa": "بند کفش را ببند"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Put on socks",
+            "fa": "جوراب‌ها را بپوش"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Put on shoes",
+            "fa": "کفش‌ها را بپوش"
+          }
+        }
+      ],
+      "correctOrder": [
+        "B",
+        "C",
+        "A"
+      ],
+      "hint": {
+        "en": "Which item touches your toes first before anything else can go on?",
+        "fa": "کدام مورد اول از همه روی پای تو قرار می‌گیرد؟"
+      },
+      "explanation": {
+        "en": "Socks → Shoes → Laces! Physical steps depend on the step right before them.",
+        "fa": "جوراب ← کفش ← بند کفش! هر مرحله به انجام شدن مرحله قبل وابسته است."
+      }
+    },
+    {
+      "id": "w1-q02",
+      "number": 2,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Sequences & Physical Order",
+        "fa": "ترتیب‌های روزمره و دنیای واقعی"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "What happens if a robot tries to execute action A (Tie shoelaces) before action C (Put on shoes)?",
+        "fa": "اگر یک ربات قبل از پوشیدن کفش (C)، بخواهد بند کفش را ببندد (A)، چه اتفاقی می‌افتد؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It magically slips its feet inside the tied shoes",
+            "fa": "پاهایش به‌طور جادویی داخل کفش گره‌خورده می‌رود"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It ties empty shoes or tangles its hands because the shoes aren't on its feet yet",
+            "fa": "بند کفش خالی را می‌بندد یا دست‌هایش گیر می‌کند چون کفش هنوز پایش نیست"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It automatically swaps the steps and waits politely",
+            "fa": "خودش خودکار ترتیب را عوض می‌کند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Remember: robots don't guess! They run the exact step you wrote.",
+        "fa": "یادتان باشد ربات‌ها حدس نمی‌زنند! دقیقاً همان خطی را اجرا می‌کنند که نوشته‌اید."
+      },
+      "explanation": {
+        "en": "Without shoes on its feet, tying the laces ties empty shoes—or blocks the foot from fitting inside!",
+        "fa": "وقتی کفش هنوز روی پا نیست، بستن بند آن یک کار بی‌نتیجه یا خطاساز می‌شود."
+      }
+    },
+    {
+      "id": "w1-q03",
+      "number": 3,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Sequences & Physical Order",
+        "fa": "ترتیب‌های روزمره و دنیای واقعی"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "You want to draw a blue circle on paper. Which step must happen FIRST?",
+        "fa": "می‌خواهید یک دایره آبی روی کاغذ بکشید. کدام مرحله باید اول از همه انجام شود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Draw the circle on paper",
+            "fa": "دایره را روی کاغذ بکش"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Remove the cap from the marker",
+            "fa": "درِ ماژیک را بردار"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Pick up the marker",
+            "fa": "ماژیک را بردار"
+          }
+        }
+      ],
+      "correctOptionId": "c",
+      "hint": {
+        "en": "Can you uncap or draw with a marker you haven't picked up yet?",
+        "fa": "آیا می‌توان درِ ماژیکی را برداشت که هنوز در دستتان نیست؟"
+      },
+      "explanation": {
+        "en": "Pick up the marker first, then remove its cap, and finally draw the circle!",
+        "fa": "ابتدا ماژیک را برمی‌داری، بعد درِ آن را باز می‌کنی و در آخر دایره می‌کشی!"
+      }
+    },
+    {
+      "id": "w1-q04",
+      "number": 4,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Sequences & Physical Order",
+        "fa": "ترتیب‌های روزمره و دنیای واقعی"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "When brushing your teeth, what is the very LAST step of the sequence?",
+        "fa": "هنگام مسواک زدن، آخرین مرحله کدام است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Put toothpaste on the brush",
+            "fa": "خمیردندان را روی مسواک بزن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Spit and rinse with water",
+            "fa": "دهان را با آب بشوی و آبکشی کن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Brush in small circles",
+            "fa": "دندان‌ها را به شکل دایره‌های کوچک مسواک بزن"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "What cleans away all the foamy toothpaste at the end?",
+        "fa": "در پایان چه کاری کف خمیردندان را تمیز می‌کند؟"
+      },
+      "explanation": {
+        "en": "First toothpaste, then brush in circles, and LAST spit and rinse with water!",
+        "fa": "اول خمیردندان، بعد مسواک زدن و در آخر شستن و آبکشی دهان با آب!"
+      }
+    },
+    {
+      "id": "w1-q05",
+      "number": 5,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Sequences & Physical Order",
+        "fa": "ترتیب‌های روزمره و دنیای واقعی"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Why can't a computer guess that you meant to open a juice box straw wrapper before poking it into the box?",
+        "fa": "چرا کامپیوتر نمی‌تواند حدس بزند که منظورت این بوده اول پلاستیک نی آبمیوه را باز کن و بعد آن را داخل پاکت بزن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Computers don't have common sense or intuition — they only follow exact steps in order",
+            "fa": "کامپیوترها عقل سلیم یا حدس ندارند و فقط دستورهای دقیق را به ترتیب اجرا می‌کنند"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Computers do not like drinking juice",
+            "fa": "کامپیوترها آبمیوه دوست ندارند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Juice boxes only work inside Python loops",
+            "fa": "پاکت‌های آبمیوه فقط در حلقه‌های پایتون کار می‌کنند"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Think about how computers execute every single line of code.",
+        "fa": "فکر کن کامپیوتر هر خط کد را چگونه می‌خواند و اجرا می‌کند."
+      },
+      "explanation": {
+        "en": "Computers have zero common sense or intuition. They follow your instructions literally, step by step.",
+        "fa": "کامپیوترها هیچ شهود یا حدسی ندارند؛ فقط همان دستورهایی را که به آن‌ها می‌بده مو‌به‌مو اجرا می‌کنند."
+      }
+    },
+    {
+      "id": "w1-q06",
+      "number": 6,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Sequences & Physical Order",
+        "fa": "ترتیب‌های روزمره و دنیای واقعی"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Look at these two instructions. If you flip their order (put hands under faucet first, then turn it on), do your hands still get washed?",
+        "fa": "به این دو دستور نگاه کن. اگر ترتیبشان را برعکس کنی (اول دست‌ها زیر شیر، بعد باز کردن آب)، آیا دست‌هایت باز هم شسته می‌شوند؟"
+      },
+      "codeSnippet": "1. Turn on water faucet\n2. Place hands under faucet",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yes — both orders still wash your hands!",
+            "fa": "بله — در هر دو ترتیب دست‌هایت شسته می‌شود!"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "No — the water refuses to turn on",
+            "fa": "خیر — آب اصلاً باز نمی‌شود"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only on Tuesdays",
+            "fa": "فقط روزهای سه‌شنبه"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Picture doing it at the sink: hands in place, then turn the handle.",
+        "fa": "خودتان را کنار روشویی تصور کن: اول دست زیر شیر، بعد باز کردن شیر!"
+      },
+      "explanation": {
+        "en": "Yes! Some steps are independent and can swap order without breaking the outcome, while others (like socks before shoes) cannot.",
+        "fa": "بله! بعضی مرحله‌ها مستقل هستند و جابه‌جا کردنشان مشکلی ایجاد نمی‌کند، اما بعضی دیگر مثل جوراب قبل از کفش حتماً ترتیب ثابت دارند."
+      }
+    },
+    {
+      "id": "w1-q07",
+      "number": 7,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Spotting Missing Prerequisite Steps",
+        "fa": "پیدا کردن پیش‌نیازهای جاافتاده"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "What crucial step is missing between step 2 and step 3 in this toast recipe?",
+        "fa": "در این دستور درست کردن نان تست، چه مرحله مهمی بین مرحله ۲ و ۳ جا افتاده است؟"
+      },
+      "codeSnippet": "1. Put bread slice in toaster\n2. Push down toaster lever\n3. Eat toast",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Unplug the toaster and buy new bread",
+            "fa": "توستر را از برق بکش و نان جدید بخر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wait for the toast to pop up and take it out",
+            "fa": "صبر کن نان تست بپرد بالا و آن را بیرون بیاور"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Put the toaster inside the fridge",
+            "fa": "توستر را داخل یخچال بگذار"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Right after pushing the lever down, the bread is still raw and trapped inside!",
+        "fa": "بلافاصله بعد از فشار دادن اهرم، نان هنوز داخل توستر است و برشته نشده!"
+      },
+      "explanation": {
+        "en": "You must wait for the toast to finish popping up and take it out before trying to eat it!",
+        "fa": "قبل از خوردن نان تست، باید منتظر بمانید تا آماده شود و بالا بپرد و آن را بردار!"
+      }
+    },
+    {
+      "id": "w1-q08",
+      "number": 8,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Spotting Missing Prerequisite Steps",
+        "fa": "پیدا کردن پیش‌نیازهای جاافتاده"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "A robot receives: 1. Open door. 2. Walk into room. If the door is locked, what step was forgotten at the start?",
+        "fa": "یک ربات این دستورها را می‌گیرد: ۱. در را باز کن. ۲. وارد اتاق شو. اگر در قفل باشد، کدام مرحله در شروع فراموش شده است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Paint the door green",
+            "fa": "در را سبز رنگ کن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Unlock the door with the key",
+            "fa": "قفل در را با کلید باز کن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Close the door again",
+            "fa": "در را دوباره ببند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "What turns a 'locked' door into an 'unlocked' door?",
+        "fa": "چه کاری یک در «قفل‌شده» را به «بازشده» تبدیل می‌کند؟"
+      },
+      "explanation": {
+        "en": "Unlocking the door is a required prerequisite before opening it and walking through.",
+        "fa": "باز کردن قفل در با کلید، پیش‌نیاز ضروری قبل از باز کردن در و وارد شدن است."
+      }
+    },
+    {
+      "id": "w1-q09",
+      "number": 9,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Spotting Missing Prerequisite Steps",
+        "fa": "پیدا کردن پیش‌نیازهای جاافتاده"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "order",
+      "prompt": {
+        "en": "The red ball is inside a closed toy chest. Put ALL steps in the right order so Robo-Panda gets the ball:",
+        "fa": "توپ قرمز داخل یک جعبه اسباب‌بازی دربسته است. تمام مراحل را به ترتیب درست بچینید تا پاندا رباتی توپ را بردارد:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Pick up the red ball",
+            "fa": "توپ قرمز را بردار"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Open the toy chest lid",
+            "fa": "درِ جعبه اسباب‌بازی را باز کن"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Reach inside the chest",
+            "fa": "دست را داخل جعبه ببر"
+          }
+        }
+      ],
+      "correctOrder": [
+        "B",
+        "C",
+        "A"
+      ],
+      "hint": {
+        "en": "First open the lid, then reach inside, then grab the ball.",
+        "fa": "اول درِ جعبه را باز کن، بعد دست را داخل ببر، بعد توپ را بردار."
+      },
+      "explanation": {
+        "en": "Both opening the lid and reaching inside are prerequisites before picking up the red ball!",
+        "fa": "باز کردن درِ جعبه و بردن دست داخل آن، دو پیش‌نیاز لازم قبل از برداشتن توپ قرمز هستند!"
+      }
+    },
+    {
+      "id": "w1-q10",
+      "number": 10,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Spotting Missing Prerequisite Steps",
+        "fa": "پیدا کردن پیش‌نیازهای جاافتاده"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Robo-Panda wants to pour milk into a bowl. The milk jug is sealed with a plastic cap. What step is missing?",
+        "fa": "پاندا رباتی می‌خواهد شیر را در کاسه بریزد اما بطری شیر درپوش پلاستیکی محکمی دارد. چه مرحله‌ای جا افتاده است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Unscrew and remove the plastic cap from the milk jug",
+            "fa": "درپوش پلاستیکی بطری شیر را باز کن و بردار"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Shake the bowl upside down",
+            "fa": "کاسه را برعکس تکان بده"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Put a spoon inside the closed jug",
+            "fa": "یک قاشق داخل بطری بسته بگذار"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Can milk flow out while the jug is still sealed shut?",
+        "fa": "آیا شیر می‌تواند از بطری دربسته بیرون بریزد؟"
+      },
+      "explanation": {
+        "en": "You have to unscrew the cap first so the milk can actually pour out!",
+        "fa": "ابتدا باید درپوش بطری را باز کن تا شیر بتواند داخل کاسه بریزد!"
+      }
+    },
+    {
+      "id": "w1-q11",
+      "number": 11,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Spotting Missing Prerequisite Steps",
+        "fa": "پیدا کردن پیش‌نیازهای جاافتاده"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "If you move step 1 (Unwrap candy) to the very end (2 → 3 → 1), what goes wrong?",
+        "fa": "اگر مرحله ۱ (باز کردن کاغذ آبنبات) را به انتها ببریم (۲ ← ۳ ← ۱)، چه اشتباهی رخ می‌دهد؟"
+      },
+      "codeSnippet": "1. Unwrap candy\n2. Put candy in mouth\n3. Throw wrapper in trash",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The candy tastes twice as sweet",
+            "fa": "آبنبات دو برابر شیرین‌تر می‌شود"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "You put wrapped candy straight into your mouth!",
+            "fa": "آبنبات را با کاغذش داخل دهان می‌گذاری!"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The wrapper melts into chocolate",
+            "fa": "کاغذش تبدیل به شکلات می‌شود"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Check the new step 1: 'Put candy in mouth' before unwrapping!",
+        "fa": "مرحله جدید اول را ببین: قبل از باز کردن کاغذ، آن را در دهان می‌گذارد!"
+      },
+      "explanation": {
+        "en": "Moving the unwrap step to the end causes a hilarious bug: eating candy still in its wrapper!",
+        "fa": "بردن مرحله باز کردن کاغذ به آخر برنامه باعث یک باگ خنده‌دار می‌شود: خوردن آبنبات با کاغذ!"
+      }
+    },
+    {
+      "id": "w1-q12",
+      "number": 12,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Spotting Missing Prerequisite Steps",
+        "fa": "پیدا کردن پیش‌نیازهای جاافتاده"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Why is skipping a prerequisite step usually worse for a program than just running steps slowly?",
+        "fa": "چرا رد کردن یک پیش‌نیاز برای یک برنامه کامپیوتری معمولاً بدتر از آهسته اجرا کردن مرحله‌هاست؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Skipping a prerequisite causes the program to fail or crash because a required condition wasn't met",
+            "fa": "رد کردن پیش‌نیاز باعث شکست یا توقف برنامه می‌شود چون شرط لازم آماده نشده است"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Slow programs always delete themselves",
+            "fa": "برنامه‌های آهسته همیشه خودشان را پاک می‌کنند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Computers get bored when programs are fast",
+            "fa": "کامپیوترها وقتی برنامه سریع است حوصله‌شان سر می‌رود"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Slow still works; missing a required condition breaks the whole task.",
+        "fa": "آهسته بودن باز هم به نتیجه می‌رسد، اما نبودن پیش‌نیاز کل کار را خراب می‌کند."
+      },
+      "explanation": {
+        "en": "A slow program still finishes correctly. Skipping a prerequisite breaks the state needed by later lines and crashes the quest!",
+        "fa": "یک برنامه آهسته باز هم درست تمام می‌شود، اما رد کردن یک پیش‌نیاز کل برنامه را متوقف یا خراب می‌کند!"
+      }
+    },
+    {
+      "id": "w1-q13",
+      "number": 13,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Literal Robot Thinking & Bugs",
+        "fa": "تفکر دقیق ربات و شناخت باگ‌ها"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "You tell Robo-Panda: 'Put peanut butter on the bread.' Robo-Panda slams the unopened glass jar onto the bread! Which instruction fixes the bug?",
+        "fa": "به پاندا رباتی می‌گویی: «کره بادام‌زمینی را روی نان بگذار.» او شیشه دربسته را می‌کوبد روی نان! کدام دستور این باگ را درست می‌کند؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "'Put peanut butter on the bread, please!'",
+            "fa": "«لطفاً کره بادام‌زمینی را روی نان بگذار!»"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "'Use a butter knife to scoop peanut butter from the open jar, then spread it onto the bread slice.'",
+            "fa": "«با چاقوی کره، مقداری کره از شیشه بازشده بردار و روی برش نان بمال.»"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "'Throw the jar harder next time.'",
+            "fa": "«دفعه بعد شیشه را محکم‌تر پرت کن.»"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Robots need exact tools and actions: open jar, scoop with knife, spread on slice.",
+        "fa": "ربات نیاز به ابزار و کار دقیق دارد: شیشه باز، برداشتن با چاقو و مالیدن روی نان."
+      },
+      "explanation": {
+        "en": "Precise wording removes ambiguity so literal-minded robots do exactly what you intended.",
+        "fa": "نوشتن دستور دقیق و روشن باعث می‌شود ربات دقیقاً همان کاری را انجام دهد که منظورت است."
+      }
+    },
+    {
+      "id": "w1-q14",
+      "number": 14,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Literal Robot Thinking & Bugs",
+        "fa": "تفکر دقیق ربات و شناخت باگ‌ها"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "A robot receives: 'Walk forward until you reach the wall.' A wooden chair is sitting between the robot and the wall. What happens?",
+        "fa": "ربات این دستور را می‌گیرد: «آنقدر جلو برو تا به دیوار برسی.» یک صندلی چوبی بین ربات و دیوار است. چه اتفاقی می‌افتد؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The robot gracefully leaps over the chair",
+            "fa": "ربات با مهارت از روی صندلی می‌پرد"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The robot bumps into the chair and keeps pushing against it because it was told to look for the wall, not the chair",
+            "fa": "ربات به صندلی برخورد می‌کند و به آن فشار می‌آورد چون فقط گفته شده به دنبال دیوار باشد"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The chair disappears automatically",
+            "fa": "صندلی خودکار غیب می‌شود"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "The command only mentioned checking for ONE obstacle: the wall.",
+        "fa": "در دستور فقط نام یک مانع آورده شده است: دیوار!"
+      },
+      "explanation": {
+        "en": "Literal robots only watch for the exact condition in their code—so the chair stops them in their tracks!",
+        "fa": "ربات دقیق فقط دنبال شرطی می‌گردد که در کد آمده است؛ پس جلوی صندلی گیر می‌کند!"
+      }
+    },
+    {
+      "id": "w1-q15",
+      "number": 15,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Literal Robot Thinking & Bugs",
+        "fa": "تفکر دقیق ربات و شناخت باگ‌ها"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "code",
+      "prompt": {
+        "en": "Robo-Panda starts facing North. Run turn_left() as Step 1. Print which compass direction it faces after Step 1 (using the direction variable).",
+        "fa": "پاندا رباتی رو به شمال (North) ایستاده است. در مرحله ۱ فرمان turn_left() اجرا می‌شود. مقدار متغیر direction را چاپ کن تا جهت جدید نمایش داده شود."
+      },
+      "codeSnippet": "1. Turn Left\n2. Move 2 steps forward\n3. Turn Right",
+      "starterCode": "facing = \"North\"\nfacing = turn_left(facing)\nprint(facing)",
+      "solutionCode": "facing = \"North\"\nfacing = turn_left(facing)\nprint(facing)",
+      "expectedStdout": "West",
+      "astRules": {
+        "requiredVariables": [
+          "facing"
+        ],
+        "requiredCalls": [
+          "turn_left",
+          "print"
+        ],
+        "forbidHardcodedPrint": true
+      },
+      "hint": {
+        "en": "On a compass, left of North is West! Keep the variable facing and call turn_left(facing).",
+        "fa": "روی قطب‌نما، سمت چپ شمال، غرب (West) است! متغیر facing را با turn_left(facing) به‌روزرسانی و چاپ کن."
+      },
+      "explanation": {
+        "en": "Turning left from North points Robo-Panda straight toward West!",
+        "fa": "چرخش به چپ از سمت شمال، پاندا رباتی را رو به غرب (West) قرار می‌دهد!"
+      }
+    },
+    {
+      "id": "w1-q16",
+      "number": 16,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Literal Robot Thinking & Bugs",
+        "fa": "تفکر دقیق ربات و شناخت باگ‌ها"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "code",
+      "prompt": {
+        "en": "Continuing from Q15: Robo-Panda starts facing North, runs turn_left(), moves forward 2 steps, then runs turn_right(). Complete the Python code and print the final facing direction!",
+        "fa": "ادامه سؤال ۱۵: پاندا رباتی از شمال شروع می‌کند، turn_left() می‌زند، ۲ قدم جلو می‌رود و سپس turn_right() می‌زند. کد را کامل کن و جهت نهایی را چاپ کن!"
+      },
+      "starterCode": "facing = \"North\"\nfacing = turn_left(facing)\n# Step 2: move 2 steps forward (does not change facing)\n# Step 3: add turn_right(facing) below!\nprint(facing)",
+      "solutionCode": "facing = \"North\"\nfacing = turn_left(facing)\nfacing = turn_right(facing)\nprint(facing)",
+      "expectedStdout": "North",
+      "astRules": {
+        "requiredVariables": [
+          "facing"
+        ],
+        "requiredCalls": [
+          "turn_left",
+          "turn_right",
+          "print"
+        ],
+        "forbidHardcodedPrint": true
+      },
+      "hint": {
+        "en": "Add the line facing = turn_right(facing) before print(facing).",
+        "fa": "خط facing = turn_right(facing) را قبل از print(facing) اضافه کن."
+      },
+      "explanation": {
+        "en": "Left from North is West, moving forward keeps you facing West, then Right brings you right back to North!",
+        "fa": "چپ از شمال می‌شود غرب، حرکت رو به جلو جهت را تغییر نمی‌دهد و راست زدن دوباره تو را به شمال برمی‌گرداند!"
+      }
+    },
+    {
+      "id": "w1-q17",
+      "number": 17,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Literal Robot Thinking & Bugs",
+        "fa": "تفکر دقیق ربات و شناخت باگ‌ها"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "When a computer runs a list of commands top-to-bottom, does it run Command #3 before Command #2 is finished?",
+        "fa": "وقتی کامپیوتر فهرستی از دستورها را از بالا به پایین اجرا می‌کند، آیا قبل از تمام شدن دستور ۲، سراغ دستور ۳ می‌رود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yes, it runs random lines whenever it feels like it",
+            "fa": "بله، هر خطی که دلش بخواهد تصادفی اجرا می‌کند"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "No, it waits for each command to finish before moving to the next line",
+            "fa": "خیر، صبر می‌کند هر دستور کامل تمام شود و بعد به خط بعدی می‌رود"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It always runs from the bottom line upward",
+            "fa": "همیشه از پایین به بالا اجرا می‌کند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Think of reading a recipe line by line.",
+        "fa": "مثل خواندن یک دستور آشپزی خط‌به‌خط فکر کن."
+      },
+      "explanation": {
+        "en": "In sequential execution, line 3 never begins until line 2 finishes!",
+        "fa": "در اجرای ترتیبی (Sequential)، تا وقتی خط ۲ تمام نشود، خط ۳ شروع نمی‌شود!"
+      }
+    },
+    {
+      "id": "w1-q18",
+      "number": 18,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Literal Robot Thinking & Bugs",
+        "fa": "تفکر دقیق ربات و شناخت باگ‌ها"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "code",
+      "prompt": {
+        "en": "Fix the bug in line 2 of this 4-line script! Remember: line 1 runs fine, but line 2 crashes because 'prnt' is misspelled. Change 'prnt' to 'print'.",
+        "fa": "باگ خط ۲ این برنامه ۴ خطی را اصلاح کن! خط ۱ درست اجرا می‌شود اما خط ۲ چون prnt اشتباه تایپ شده متوقف می‌شود. آن را به print تغییر بده."
+      },
+      "starterCode": "print(\"Step 1 ok\")\nprnt(\"Step 2 fixed\")\nprint(\"Step 3 ok\")\nprint(\"Step 4 ok\")",
+      "solutionCode": "print(\"Step 1 ok\")\nprint(\"Step 2 fixed\")\nprint(\"Step 3 ok\")\nprint(\"Step 4 ok\")",
+      "expectedStdout": "Step 1 ok\nStep 2 fixed\nStep 3 ok\nStep 4 ok",
+      "astRules": {
+        "requiredCalls": [
+          "print"
+        ],
+        "minLines": 4
+      },
+      "hint": {
+        "en": "Check the spelling on line 2: prnt is missing the letter i!",
+        "fa": "املای خط ۲ را ببین: در prnt حرف i جا افتاده است!"
+      },
+      "explanation": {
+        "en": "Yes! Line 1 runs before a crash on line 2. Fixing the typo lets lines 2, 3, and 4 finish cleanly!",
+        "fa": "آفرین! وقتی خط ۲ خطا دارد خط ۱ اجرا شده است، اما با اصلاح املای خط ۲ تمام ۴ خط اجرا می‌شوند!"
+      }
+    },
+    {
+      "id": "w1-q19",
+      "number": 19,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Grid Navigation & Precise Directions",
+        "fa": "مسیریابی در شبکه و جهت‌های دقیق"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "code",
+      "prompt": {
+        "en": "Robo-Panda is at A1 facing North. Write the exact move_forward() commands needed to reach A3 (one call per tile).",
+        "fa": "پاندا رباتی روی خانه A1 رو به شمال ایستاده است. دقیقاً چند فرمان move_forward() بنویس تا به خانه A3 برسد؟"
+      },
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 1,
+          "facing": "N"
+        },
+        "path": [
+          {
+            "col": 0,
+            "row": 1
+          },
+          {
+            "col": 0,
+            "row": 2
+          },
+          {
+            "col": 0,
+            "row": 3
+          }
+        ],
+        "highlightTile": {
+          "col": 0,
+          "row": 3,
+          "tone": "safe"
+        },
+        "showKeyAtA2": true,
+        "showGateAtD3": true
+      },
+      "starterCode": "# Move Robo-Panda from A1 to A3\nmove_forward()\n# Add one more move_forward()!",
+      "solutionCode": "move_forward()\nmove_forward()",
+      "expectedPandaPos": {
+        "col": 0,
+        "row": 3
+      },
+      "astRules": {
+        "requiredCalls": [
+          "move_forward"
+        ],
+        "minLines": 2
+      },
+      "hint": {
+        "en": "From A1 to A2 is 1 step; from A2 to A3 is step #2!",
+        "fa": "از A1 به A2 یک قدم است و از A2 به A3 قدم دوم!"
+      },
+      "explanation": {
+        "en": "Exactly 2 move_forward() commands move Robo-Panda from A1 → A2 → A3!",
+        "fa": "دقیقاً ۲ فرمان move_forward() پاندا رباتی را از A1 به A2 و سپس A3 می‌برد!"
+      }
+    },
+    {
+      "id": "w1-q20",
+      "number": 20,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Grid Navigation & Precise Directions",
+        "fa": "مسیریابی در شبکه و جهت‌های دقیق"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Look at the grid! If Robo-Panda goes A1 → A3 → Turn Right → Move Forward 1 tile, which square does it land on? Is it safe?",
+        "fa": "به شبکه نگاه کن! اگر پاندا رباتی از A1 به A3 برود، به راست بچرخد و یک خانه جلو برود، روی کدام خانه می‌افتد؟ آیا امن است؟"
+      },
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 3,
+          "facing": "E"
+        },
+        "path": [
+          {
+            "col": 0,
+            "row": 1
+          },
+          {
+            "col": 0,
+            "row": 2
+          },
+          {
+            "col": 0,
+            "row": 3
+          },
+          {
+            "col": 1,
+            "row": 3
+          }
+        ],
+        "highlightTile": {
+          "col": 1,
+          "row": 3,
+          "tone": "danger"
+        },
+        "showKeyAtA2": true,
+        "showGateAtD3": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "B3 — NOT safe, it's the Mud Puddle!",
+            "fa": "خانه B3 — امن نیست، چاله گل است!"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A4 — Completely safe!",
+            "fa": "خانه A4 — کاملاً امن است!"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "D4 — Straight to the Sloth!",
+            "fa": "خانه D4 — مستقیم پیش تنبل!"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Facing North, turning Right aims East. One tile East from A3 is column B, row 3.",
+        "fa": "وقتی رو به شمال هستی، چرخش به راست تو را رو به شرق می‌کند. یک خانه شرق A3 می‌شود B3!"
+      },
+      "explanation": {
+        "en": "SPLASH! Turning right at A3 and stepping forward drops Robo-Panda straight into the Mud Puddle at B3!",
+        "fa": "شِلِپ! چرخش به راست در A3 و یک قدم جلو رفتن پاندا رباتی را داخل چاله گل B3 می‌اندازد!"
+      }
+    },
+    {
+      "id": "w1-q21",
+      "number": 21,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Grid Navigation & Precise Directions",
+        "fa": "مسیریابی در شبکه و جهت‌های دقیق"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "How can Robo-Panda safely detour around the Mud Puddle at B3 to reach the Sloth at D4?",
+        "fa": "پاندا رباتی چگونه می‌تواند چاله گل B3 را به‌طور امن دور بزند تا به تنبل در D4 برسد؟"
+      },
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 1,
+          "facing": "N"
+        },
+        "path": [
+          {
+            "col": 0,
+            "row": 1
+          },
+          {
+            "col": 0,
+            "row": 2
+          },
+          {
+            "col": 0,
+            "row": 3
+          },
+          {
+            "col": 0,
+            "row": 4
+          },
+          {
+            "col": 1,
+            "row": 4
+          },
+          {
+            "col": 2,
+            "row": 4
+          },
+          {
+            "col": 3,
+            "row": 4
+          }
+        ],
+        "highlightTile": {
+          "col": 3,
+          "row": 4,
+          "tone": "goal"
+        },
+        "showKeyAtA2": true,
+        "showGateAtD3": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Walk straight through B3 really fast",
+            "fa": "با سرعت زیاد مستقیم از روی B3 رد شود"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Detour around row 3 — go up to row 4 (or across row 1/2 to column C/D) before moving past B3",
+            "fa": "قبل از رسیدن به B3، از ردیف ۴ (یا از ردیف ۱/۲ به ستون C/D) مسیر را دور بزند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave the grid completely and walk off the map",
+            "fa": "کلاً از نقشه خارج شود"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Row 4 (A4 → B4 → C4) and rows 1–2 are completely mud-free!",
+        "fa": "ردیف ۴ (A4 → B4 → C4) و ردیف‌های ۱ و ۲ هیچ چاله گلی ندارند!"
+      },
+      "explanation": {
+        "en": "Detouring along clear rows (either A4 → C4 above the mud or row 1/2 to C/D below) keeps Robo-Panda spotless!",
+        "fa": "عبور از ردیف‌های بدون گل (مثل رفتن به A4 و سپس C4) پاندا رباتی را تمیز نگه می‌دارد!"
+      }
+    },
+    {
+      "id": "w1-q22",
+      "number": 22,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Grid Navigation & Precise Directions",
+        "fa": "مسیریابی در شبکه و جهت‌های دقیق"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Compare Path 1 (North, North, East) vs Path 2 (East, North, North) starting at A1. If there are NO obstacles, do both paths end on the same tile?",
+        "fa": "مسیر ۱ (شمال، شمال، شرق) را با مسیر ۲ (شرق، شمال، شمال) از A1 مقایسه کن. اگر هیچ مانعی نباشد، آیا هر دو به یک خانه می‌رسند؟"
+      },
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 1,
+          "facing": "N"
+        },
+        "path": [
+          {
+            "col": 0,
+            "row": 1
+          },
+          {
+            "col": 1,
+            "row": 1
+          },
+          {
+            "col": 1,
+            "row": 2
+          },
+          {
+            "col": 1,
+            "row": 3
+          }
+        ],
+        "highlightTile": {
+          "col": 1,
+          "row": 3,
+          "tone": "safe"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yes — both paths end on tile B3!",
+            "fa": "بله — هر دو مسیر به خانه B3 می‌رسند!"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "No — Path 1 ends on A4 and Path 2 ends on C1",
+            "fa": "خیر — مسیر ۱ به A4 و مسیر ۲ به C1 می‌رسد"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No — Path 2 goes backwards off the grid",
+            "fa": "خیر — مسیر ۲ از صفحه بیرون می‌رود"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Both paths take 2 steps North (+2 rows) and 1 step East (+1 column)!",
+        "fa": "هر دو مسیر ۲ قدم شمال (۲ ردیف بالا) و ۱ قدم شرق (۱ ستون راست) دارند!"
+      },
+      "explanation": {
+        "en": "Yes! With no obstacles, order of North/East steps doesn't change the final coordinate — both land on B3!",
+        "fa": "بله! وقتی مانعی نباشد، جابه‌جا کردن ترتیب حرکت‌های شمال و شرق خانه پایانی (B3) را عوض نمی‌کند!"
+      }
+    },
+    {
+      "id": "w1-q23",
+      "number": 23,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Grid Navigation & Precise Directions",
+        "fa": "مسیریابی در شبکه و جهت‌های دقیق"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "NOW suppose tile B1 is blocked by a solid brick wall! Which path from Q22 fails immediately?",
+        "fa": "حالا فرض کن خانه B1 با یک دیوار آجری مسدود شده باشد! کدام مسیر از سؤال ۲۲ بلافاصله با شکست مواجه می‌شود؟"
+      },
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 1,
+          "facing": "N"
+        },
+        "showWallAtB1": true,
+        "highlightTile": {
+          "col": 1,
+          "row": 1,
+          "tone": "danger"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Path 1 (North, North, East) fails",
+            "fa": "مسیر ۱ (شمال، شمال، شرق) شکست می‌خورد"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Path 2 (East, North, North) fails because its FIRST move steps East into B1",
+            "fa": "مسیر ۲ (شرق، شمال، شمال) شکست می‌خورد چون اولین حرکتش به سمت دیوار B1 است"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Both paths pass right through the brick wall",
+            "fa": "هر دو مسیر مستقیم از دیوار رد می‌شوند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Check which path visits tile B1 (one tile East of A1)!",
+        "fa": "ببین کدام مسیر وارد خانه B1 (یک خانه شرق A1) می‌شود!"
+      },
+      "explanation": {
+        "en": "Obstacles make ORDER matter! Path 2's first step is East into the wall at B1, so it crashes right away.",
+        "fa": "وجود مانع باعث می‌شود ترتیب حرکت‌ها خیلی مهم شود! مسیر ۲ همان اول به دیوار B1 برخورد می‌کند."
+      }
+    },
+    {
+      "id": "w1-q24",
+      "number": 24,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Grid Navigation & Precise Directions",
+        "fa": "مسیریابی در شبکه و جهت‌های دقیق"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "code",
+      "prompt": {
+        "en": "Write a Python function can_pass_door(door_state) that returns True ONLY when door_state equals \"open\" (otherwise False). It will be graded with multiple test cases!",
+        "fa": "یک تابع پایتون به نام can_pass_door(door_state) بنویس که فقط وقتی door_state برابر \"open\" است True برگرداند وگرنه False. کد تو با چند آزمون مختلف بررسی می‌شود!"
+      },
+      "starterCode": "def can_pass_door(door_state):\n    # Return True only if door_state == \"open\"\n    pass",
+      "solutionCode": "def can_pass_door(door_state):\n    if door_state == \"open\":\n        return True\n    return False",
+      "functionName": "can_pass_door",
+      "astRules": {
+        "requiredKeywords": [
+          "def",
+          "return"
+        ],
+        "requiredOperators": [
+          "=="
+        ]
+      },
+      "testCases": [
+        {
+          "label": {
+            "en": "Open door",
+            "fa": "در باز"
+          },
+          "callExpression": "can_pass_door(\"open\")",
+          "expectedReturn": true
+        },
+        {
+          "label": {
+            "en": "Closed door",
+            "fa": "در بسته"
+          },
+          "callExpression": "can_pass_door(\"closed\")",
+          "expectedReturn": false
+        },
+        {
+          "label": {
+            "en": "Locked door",
+            "fa": "در قفل"
+          },
+          "callExpression": "can_pass_door(\"locked\")",
+          "expectedReturn": false
+        }
+      ],
+      "hint": {
+        "en": "Use if door_state == \"open\": return True, and otherwise return False.",
+        "fa": "از شرط if door_state == \"open\": return True استفاده کن و در غیر این صورت return False بنویس."
+      },
+      "explanation": {
+        "en": "Checking an object's state first prevents robots from crashing into solid doors!",
+        "fa": "بررسی وضعیت در (باز یا بسته) قبل از حرکت، از برخورد ربات به در جلوگیری می‌کند!"
+      }
+    },
+    {
+      "id": "w1-q25",
+      "number": 25,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "order",
+      "prompt": {
+        "en": "Baking Sub-routine: Order these 4 steps to bake the cookie safely from FIRST to LAST:",
+        "fa": "زیربرنامه پخت کلوچه: این ۴ مرحله را از اول تا آخر به ترتیب درست بچینید:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Put cookie dough on tray",
+            "fa": "خمیر کلوچه را روی سینی بچین"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Turn on oven to 350°F",
+            "fa": "فر را روی دمای مناسب روشن کن"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Take tray out with oven mitts after 10 minutes",
+            "fa": "بعد از ۱۰ دقیقه سینی را با دستکش فر بیرون بیاور"
+          }
+        },
+        {
+          "id": "D",
+          "label": {
+            "en": "Put tray inside heated oven",
+            "fa": "سینی را داخل فر گرم‌شده بگذار"
+          }
+        }
+      ],
+      "correctOrder": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "hint": {
+        "en": "Start heating the oven first so it warms up while you place dough on the tray!",
+        "fa": "اول فر را روشن کن تا هم‌زمان با چیدن خمیر روی سینی، فر گرم شود!"
+      },
+      "explanation": {
+        "en": "B → A → D → C! Heat oven, prep tray, bake inside oven, then remove with mitts.",
+        "fa": "B ← A ← D ← C! روشن کردن فر، آماده‌سازی سینی، گذاشتن در فر گرم و برداشتن با دستکش!"
+      }
+    },
+    {
+      "id": "w1-q26",
+      "number": 26,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Safety Prerequisite: Robo-Panda is about to take the hot cookie tray out of the oven. What step must happen IMMEDIATELY before touching the tray?",
+        "fa": "پیش‌نیاز ایمنی: پاندا رباتی می‌خواهد سینی داغ کلوچه را از فر بیرون بیاورد. بلافاصله قبل از دست زدن به سینی چه کاری واجب است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Turn off the kitchen lights",
+            "fa": "چراغ آشپزخانه را خاموش کند"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Put on oven mitts",
+            "fa": "دستکش مخصوص فر بپوشد"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Open the garden gate",
+            "fa": "دروازه باغ را باز کند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "What protects Robo-Panda's paws from a blazing hot metal tray?",
+        "fa": "چه چیزی دست‌های پاندا رباتی را از سوختن با سینی داغ محافظت می‌کند؟"
+      },
+      "explanation": {
+        "en": "Always put on oven mitts before touching a hot baking tray — safety prerequisites matter!",
+        "fa": "همیشه قبل از دست زدن به سینی داغ باید دستکش فر پوشید!"
+      }
+    },
+    {
+      "id": "w1-q27",
+      "number": 27,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "order",
+      "prompt": {
+        "en": "Kitchen Exit: The kitchen door is locked AND closed. Place these 3 door actions in exact order:",
+        "fa": "خروج از آشپزخانه: در آشپزخانه هم قفل است و هم بسته. این ۳ کار را به ترتیب دقیق بچینید:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Push door open",
+            "fa": "در را هل بده تا باز شود"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Turn key in lock",
+            "fa": "کلید را در قفل بچرخان"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Turn door handle",
+            "fa": "دستگیره در را بچرخان"
+          }
+        }
+      ],
+      "correctOrder": [
+        "B",
+        "C",
+        "A"
+      ],
+      "hint": {
+        "en": "Unlock → Unlatch handle → Push open.",
+        "fa": "باز کردن قفل ← چرخاندن دستگیره ← هل دادن در!"
+      },
+      "explanation": {
+        "en": "B → C → A! You must unlock first, turn the handle second, and push open last.",
+        "fa": "B ← C ← A! اول باز کردن قفل، دوم چرخاندن دستگیره و سوم هل دادن در!"
+      }
+    },
+    {
+      "id": "w1-q28",
+      "number": 28,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "mcq",
+      "prompt": {
+        "en": "On tile A2 there is a Gate Key needed to unlock the fence at D3. Which tile MUST Robo-Panda visit first?",
+        "fa": "روی خانه A2 یک کلید دروازه قرار دارد که برای باز کردن حصار در خانه D3 لازم است. پاندا رباتی باید اول سراغ کدام خانه برود؟"
+      },
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 1,
+          "facing": "N"
+        },
+        "showKeyAtA2": true,
+        "showGateAtD3": true,
+        "highlightTile": {
+          "col": 0,
+          "row": 2,
+          "tone": "key"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A2 first — collect the Gate Key before walking to D3!",
+            "fa": "اول A2 — کلید دروازه را بردارد و بعد به D3 برود!"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "D3 first — unlock the fence without a key",
+            "fa": "اول D3 — دروازه را بدون کلید باز کند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "B3 first — take a quick mud bath",
+            "fa": "اول B3 — یک حمام گل بگیرد"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "You can't unlock a gate without holding the key first!",
+        "fa": "بدون داشتن کلید نمی‌توان دروازه قفل را باز کرد!"
+      },
+      "explanation": {
+        "en": "Picking up the key at A2 is a required prerequisite before unlocking the gate at D3.",
+        "fa": "برداشتن کلید در A2 پیش‌نیاز لازم برای باز کردن دروازه در D3 است!"
+      }
+    },
+    {
+      "id": "w1-q29",
+      "number": 29,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "code",
+      "prompt": {
+        "en": "Combine the kitchen steps into a glitch-free routine! Run: turn_on_oven(), bake_cookie(), put_on_mitts(), take_cookie(), unlock_door(), open_door().",
+        "fa": "مرحله‌های آشپزخانه را در یک ترتیب بدون خطا بنویس: turn_on_oven()، bake_cookie()، put_on_mitts()، take_cookie()، unlock_door() و open_door()."
+      },
+      "useRoboPandaSim": true,
+      "simMode": "kitchen-only",
+      "starterCode": "# Kitchen & Door Exit Routine (in exact order!)\nturn_on_oven()\nbake_cookie()\n# Add put_on_mitts(), take_cookie(), unlock_door(), open_door()\n",
+      "solutionCode": "turn_on_oven()\nbake_cookie()\nput_on_mitts()\ntake_cookie()\nunlock_door()\nopen_door()",
+      "astRules": {
+        "requiredCalls": [
+          "turn_on_oven",
+          "bake_cookie",
+          "put_on_mitts",
+          "take_cookie",
+          "unlock_door",
+          "open_door"
+        ],
+        "requiredCallOrder": [
+          "turn_on_oven",
+          "bake_cookie",
+          "put_on_mitts",
+          "take_cookie",
+          "unlock_door",
+          "open_door"
+        ]
+      },
+      "hint": {
+        "en": "Watch the order: oven ON → bake → mitts → take cookie → unlock door → open door.",
+        "fa": "ترتیب را دقیق نگه داری: روشن کردن فر ← پخت ← دستکش ← برداشتن کلوچه ← باز کردن قفل ← باز کردن در."
+      },
+      "explanation": {
+        "en": "Awesome! Robo-Panda now holds a warm cookie safely outside the unlocked kitchen door!",
+        "fa": "عالی! پاندا رباتی الان با کلوچه گرم و سالم آماده ورود به هزارتو است!"
+      }
+    },
+    {
+      "id": "w1-q30",
+      "number": 30,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "code",
+      "prompt": {
+        "en": "The Final Master Algorithm! Complete the full sequence to bake the cookie, exit the kitchen, pick up the key at A2, bypass mud at B3 (A4 → C4 → C3), unlock gate D3, and deliver the cookie to the Sloth at D4!",
+        "fa": "الگوریتم نهایی استاد! تمام مراحل را بنویس تا کلوچه پخته شود، کلید A2 برداشته شود، چاله گل B3 دور زده شود (A4 → C4 → C3)، دروازه D3 باز شود و کلوچه روی D4 به تنبل برسد!"
+      },
+      "useRoboPandaSim": true,
+      "simMode": "full-quest",
+      "grid": {
+        "panda": {
+          "col": 0,
+          "row": 1,
+          "facing": "N"
+        },
+        "showKeyAtA2": true,
+        "showGateAtD3": true,
+        "path": [
+          {
+            "col": 0,
+            "row": 1
+          },
+          {
+            "col": 0,
+            "row": 2
+          },
+          {
+            "col": 0,
+            "row": 3
+          },
+          {
+            "col": 0,
+            "row": 4
+          },
+          {
+            "col": 1,
+            "row": 4
+          },
+          {
+            "col": 2,
+            "row": 4
+          },
+          {
+            "col": 2,
+            "row": 3
+          },
+          {
+            "col": 3,
+            "row": 3
+          },
+          {
+            "col": 3,
+            "row": 4
+          }
+        ],
+        "highlightTile": {
+          "col": 3,
+          "row": 4,
+          "tone": "goal"
+        }
+      },
+      "starterCode": "# Master 10-step Sloth Cookie Delivery Algorithm!\nturn_on_oven()\nbake_cookie()\nput_on_mitts()\ntake_cookie()\nunlock_door()\nopen_door()\nmove_to(\"A2\")\npick_up_key()\n# Finish dodging B3 via A4 -> C4 -> C3, unlock D3, move to D4, deliver_cookie()!\n",
+      "solutionCode": "turn_on_oven()\nbake_cookie()\nput_on_mitts()\ntake_cookie()\nunlock_door()\nopen_door()\nmove_to(\"A2\")\npick_up_key()\nmove_to(\"A4\")\nmove_to(\"C4\")\nmove_to(\"C3\")\nunlock_gate(\"D3\")\nmove_to(\"D3\")\nmove_to(\"D4\")\ndeliver_cookie()",
+      "astRules": {
+        "requiredCalls": [
+          "turn_on_oven",
+          "bake_cookie",
+          "put_on_mitts",
+          "take_cookie",
+          "unlock_door",
+          "open_door",
+          "pick_up_key",
+          "unlock_gate",
+          "deliver_cookie"
+        ],
+        "requiredCallOrder": [
+          "turn_on_oven",
+          "bake_cookie",
+          "put_on_mitts",
+          "take_cookie",
+          "unlock_door",
+          "open_door",
+          "pick_up_key",
+          "unlock_gate",
+          "deliver_cookie"
+        ],
+        "minLines": 10
+      },
+      "hint": {
+        "en": "After pick_up_key(): move_to(\"A4\"), move_to(\"C4\"), move_to(\"C3\"), unlock_gate(\"D3\"), move_to(\"D3\"), move_to(\"D4\"), deliver_cookie().",
+        "fa": "بعد از pick_up_key() بنویس: move_to(\"A4\")، move_to(\"C4\")، move_to(\"C3\")، unlock_gate(\"D3\")، move_to(\"D3\")، move_to(\"D4\")، deliver_cookie()."
+      },
+      "explanation": {
+        "en": "VICTORY! You mastered sequencing, prerequisites, literal robot debugging, and maze navigation to deliver a warm cookie to the happy Sloth!",
+        "fa": "پیروزی! تو ترتیب اجرا، پیش‌نیازها، رفع باگ‌های دقیق ربات و مسیریابی هزارتو را عالی یاد گرفتید و کلوچه گرم را به تنبل شاد رساندید!"
+      }
+    }
+  ]
+}

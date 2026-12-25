@@ -1,0 +1,1567 @@
+{
+  "id": "01-space-station-launch",
+  "worldId": "02-decomposition",
+  "worldNumber": 2,
+  "theme": "space-cobalt",
+  "title": {
+    "en": "Task Modularization (Decomposition)",
+    "fa": "تقسیم کارها به بخش‌ها (تجزیه مسئله)"
+  },
+  "description": {
+    "en": "Big problems feel scary when tackled all at once. Learn how to decompose a giant mission into tidy, independent sub-modules that are easy to build, read, and fix.",
+    "fa": "کارهای بزرگ اگر یکجا انجام شوند ترسناک و شلوغ می‌شوند. یاد بگیرید چگونه یک مأموریت عظیم را به بخش‌های کوچک، مستقل و قابل‌اصلاح تقسیم کن."
+  },
+  "mainChallenge": {
+    "id": "world-2-main-space-launch",
+    "points": 120,
+    "simulatorType": "space-launch",
+    "heroImage": "/src/assets/images/hero_astro_cat_launch_1798104928561.jpg",
+    "victoryImage": "/src/assets/images/astro_cat_orbit_victory_1798104929835.jpg",
+    "badgeImage": "/src/assets/images/badge_space_launch_1798104929265.jpg",
+    "badgeTitle": {
+      "en": "Golden Orbital Architect",
+      "fa": "نشان طلایی معمار مداری"
+    },
+    "title": {
+      "en": "The Ultimate Space Station Launch",
+      "fa": "پرتاب بزرگ ایستگاه فضایی"
+    },
+    "subtitle": {
+      "en": "Decompose Commander Astro-Cat's launch into 3 clean Python modules: Assembly, Crew Prep, and Ignition.",
+      "fa": "پرتاب کاپیتان پیشی‌فضایی را به ۳ بخش مرتب پایتون تقسیم کن: مونتاژ، آماده‌سازی خدمه و پرتاب."
+    },
+    "scenario": {
+      "en": "Commander Astro-Cat has to launch the ultimate Space Station into orbit! Trying to write one giant, messy list of 50 steps makes it easy to forget details and crash the mission. Breaking the launch into 3 independent sub-modules keeps every stage clear and safe.",
+      "fa": "کاپیتان پیشی‌فضایی باید ایستگاه فضایی را به مدار زمین پرتاب کند! نوشتن یک فهرست شلوغ و ۵۰ مرحله‌ای باعث فراموش شدن جزئیات مهم می‌شود. با شکستن این مأموریت به ۳ بخش مستقل، هر بخش ساده، مرتب و ایمن می‌شود."
+    },
+    "goal": {
+      "en": "Organize your Python program with 3 clear comment headers (# Module A, # Module B, # Module C) covering Rocket Assembly & Fueling, Astronaut Prep & Life Support, and Launch Countdown & Ignition — then blast off into orbit!",
+      "fa": "برنامه پایتون را با ۳ تیتر واضح (# Module A، # Module B، # Module C) سازمان‌دهی کن: ساخت و سوخت‌گیری، آماده کردن فضانورد و پشتیبانی حیات، و شمارش معکوس و روشن کردن موتورها — تا موشک به مدار زمین برسد!"
+    },
+    "hint": {
+      "en": "Include all 3 headers (# Module A, # Module B, # Module C) and call: inspect_rocket_frame(), attach_booster_rockets(), fill_fuel_tanks(), put_on_spacesuits(), check_oxygen_system(), lock_cabin_door(), run_countdown(), ignite_engines(), release_clamps().",
+      "fa": "هر ۳ تیتر (# Module A، # Module B و # Module C) را بنویس و این ۹ فرمان را به ترتیب صدا زدن کن: inspect_rocket_frame()، attach_booster_rockets()، fill_fuel_tanks()، put_on_spacesuits()، check_oxygen_system()، lock_cabin_door()، run_countdown()، ignite_engines()، release_clamps()."
+    },
+    "starterCode": "# --- MAIN SPACE LAUNCH PROGRAM ---\n\n# Module A: Rocket Assembly & Fueling\ninspect_rocket_frame()\nattach_booster_rockets()\n# Add fill_fuel_tanks()\n\n# Module B: Astronaut Prep & Life Support\nput_on_spacesuits()\n# Add check_oxygen_system() and lock_cabin_door()\n\n# Module C: Launch Countdown & Ignition\n# Add run_countdown(), ignite_engines(), and release_clamps()\n",
+    "solutionCode": "# --- MAIN SPACE LAUNCH PROGRAM ---\n\n# Module A: Rocket Assembly & Fueling\ninspect_rocket_frame()\nattach_booster_rockets()\nfill_fuel_tanks()\n\n# Module B: Astronaut Prep & Life Support\nput_on_spacesuits()\ncheck_oxygen_system()\nlock_cabin_door()\n\n# Module C: Launch Countdown & Ignition\nrun_countdown()\nignite_engines()\nrelease_clamps()",
+    "astRules": {
+      "requiredComments": [
+        "Module A",
+        "Module B",
+        "Module C"
+      ],
+      "requiredCalls": [
+        "inspect_rocket_frame",
+        "attach_booster_rockets",
+        "fill_fuel_tanks",
+        "put_on_spacesuits",
+        "check_oxygen_system",
+        "lock_cabin_door",
+        "run_countdown",
+        "ignite_engines",
+        "release_clamps"
+      ],
+      "requiredCallOrder": [
+        "inspect_rocket_frame",
+        "attach_booster_rockets",
+        "fill_fuel_tanks",
+        "put_on_spacesuits",
+        "check_oxygen_system",
+        "lock_cabin_door",
+        "run_countdown",
+        "ignite_engines",
+        "release_clamps"
+      ],
+      "minLines": 9
+    }
+  },
+  "questions": [
+    {
+      "id": "w2-q01",
+      "number": 1,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Chunking & Big-Picture Debuilding",
+        "fa": "تکه‌تکه‌سازی روزمره و دیدن تصویر بزرگ"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "What does \"Decomposition\" mean in algorithmic thinking?",
+        "fa": "مفهوم «تجزیه مسئله» یا Decomposition در تفکر الگوریتمی چیست؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Breaking a big, complicated problem into smaller, easier-to-manage pieces (sub-tasks)",
+            "fa": "شکستن یک مسئله بزرگ و پیچیده به بخش‌های کوچک‌تر و ساده‌تر (زیرکارها)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Deleting half of the code to make it shorter",
+            "fa": "پاک کردن نیمی از کدها برای کوتاه‌تر شدن برنامه"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Running every command backwards from bottom to top",
+            "fa": "اجرای تمام دستورها از پایین به بالا"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Think about how \"de-compose\" means splitting something big apart into tidy smaller parts.",
+        "fa": "به معنی کلمه فکر کن: تقسیم یک کار بزرگ به تکه‌های کوچک و قابل‌مدیریت."
+      },
+      "explanation": {
+        "en": "Decomposition means breaking a big, complicated problem down into smaller sub-tasks that are easier to solve one by one!",
+        "fa": "تجزیه مسئله یعنی شکستن یک کار بزرگ و پیچیده به زیرکارهای کوچک‌تر تا حل کردن آن‌ها آسان‌تر شود!"
+      }
+    },
+    {
+      "id": "w2-q02",
+      "number": 2,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Chunking & Big-Picture Debuilding",
+        "fa": "تکه‌تکه‌سازی روزمره و دیدن تصویر بزرگ"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Cleaning your entire bedroom feels too big and overwhelming. Which option decomposes it into 3 clear, manageable chunks?",
+        "fa": "مرتب کردن کل اتاق خیلی بزرگ و خسته‌کننده به نظر می‌رسد. کدام گزینه آن را به ۳ بخش واضح و کوچک تقسیم می‌کند؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Just stare at the messy room until it disappears",
+            "fa": "فقط به اتاق شلوغ نگاه کن تا خودش مرتب شود"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "1) Make the bed, 2) Pick up toys from the floor, 3) Put clothes into the closet",
+            "fa": "۱) مرتب کردن تخت، ۲) جمع کردن اسباب‌بازی‌ها از روی زمین، ۳) گذاشتن لباس‌ها داخل کمد"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Move one single sock and stop",
+            "fa": "فقط یک جوراب را جابه‌جا کن و کار را رها کن"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Look for 3 clear mini-jobs that together finish the whole bedroom!",
+        "fa": "به دنبال ۳ کار کوچک و روشن بگرد که با هم کل اتاق را تمیز می‌کنند!"
+      },
+      "explanation": {
+        "en": "Splitting the bedroom into bed, floor toys, and clothes closet makes the big job feel calm and doable!",
+        "fa": "تقسیم کار به تخت، اسباب‌بازی‌ها و کمد لباس باعث می‌شود کل کار خیلی ساده‌تر و سریع‌تر انجام شود!"
+      }
+    },
+    {
+      "id": "w2-q03",
+      "number": 3,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Chunking & Big-Picture Debuilding",
+        "fa": "تکه‌تکه‌سازی روزمره و دیدن تصویر بزرگ"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "You want to draw a superhero character. Which 3 main body modules break the drawing down cleanly?",
+        "fa": "می‌خواهی یک شخصیت ابرقهرمان بکشی. کدام ۳ بخش اصلی بهترین تجزیه برای نقاشی هستند؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "1) Head and mask, 2) Body and cape, 3) Legs and boots",
+            "fa": "۱) سر و نقاب، ۲) بدن و شنل، ۳) پاها و چکمه‌ها"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "1) Draw everything in one giant scribble, 2) Erase, 3) Stop",
+            "fa": "۱) کشیدن همه چیز با یک خط خطی بزرگ، ۲) پاک کردن، ۳) توقف"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "1) Only the shoelace, 2) Only a cloud, 3) Only the paper corner",
+            "fa": "۱) فقط بند کفش، ۲) فقط یک ابر، ۳) فقط گوشه کاغذ"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Think top-to-bottom body parts that artists draw one section at a time!",
+        "fa": "از بالا به پایین به بخش‌های اصلی بدن فکر کن که نقاش‌ها مرحله‌به‌مرحله می‌کشند!"
+      },
+      "explanation": {
+        "en": "Breaking a character into Head & Mask, Body & Cape, and Legs & Boots lets you focus on one clean area at a time.",
+        "fa": "تقسیم شخصیت به سر و نقاب، بدن و شنل، و پاها و چکمه‌ها باعث می‌شود روی هر بخش با دقت کار کن!"
+      }
+    },
+    {
+      "id": "w2-q04",
+      "number": 4,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Chunking & Big-Picture Debuilding",
+        "fa": "تکه‌تکه‌سازی روزمره و دیدن تصویر بزرگ"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Why is it easier to build a giant Lego castle using 5 separate numbered bags than dumping 2,000 bricks into one huge pile?",
+        "fa": "چرا ساختن یک قلعه بزرگ لگو با ۵ بسته شماره‌گذاری‌شده آسان‌تر از ریختن ۲۰۰۰ قطعه در یک توده بزرگ است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Numbered bags make the bricks heavier",
+            "fa": "بسته‌های شماره‌دار قطعه‌ها را سنگین‌تر می‌کنند"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Separate bags break a huge project into manageable steps so your brain doesn't get overwhelmed",
+            "fa": "بسته‌های جداگانه پروژه بزرگ را به بخش‌های قابل‌مدیریت تقسیم می‌کنند تا ذهن خسته و سردرگم نشود"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A pile of bricks cannot be touched by hands",
+            "fa": "به یک توده لگو نمی‌توان دست زد"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Which way helps you find the right pieces without losing track?",
+        "fa": "کدام روش کمک می‌کند قطعه‌های درست را بدون سردرگمی پیدا کنی؟"
+      },
+      "explanation": {
+        "en": "Just like Lego bags, decomposed modules keep huge coding projects organized and stress-free!",
+        "fa": "درست مثل بسته‌های لگو، بخش‌های جداگانه پروژه‌های بزرگ برنامه‌نویسی را مرتب و لذت‌بخش می‌کنند!"
+      }
+    },
+    {
+      "id": "w2-q05",
+      "number": 5,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Chunking & Big-Picture Debuilding",
+        "fa": "تکه‌تکه‌سازی روزمره و دیدن تصویر بزرگ"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Compare these two tasks: Option A is \"Planning the Birthday Party\" and Option B is \"Baking the birthday cake\". Which is the MAIN GOAL and which is a SUB-TASK?",
+        "fa": "این دو کار را مقایسه کن: گزینه A «برنامه‌ریزی جشن تولد» و گزینه B «پختن کیک تولد». کدام هدف اصلی است و کدام زیرکار؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Option A is the main goal; Option B is a sub-task",
+            "fa": "گزینه A هدف اصلی است؛ گزینه B یک زیرکار است"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Option B is the main goal; Option A is a sub-task",
+            "fa": "گزینه B هدف اصلی است؛ گزینه A یک زیرکار است"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Both are unrelated tasks",
+            "fa": "هر دو کارهایی بی‌ربط به هم هستند"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Which task sits inside the bigger event?",
+        "fa": "کدام کار بخشی کوچک‌تر از کار بزرگ‌تر است؟"
+      },
+      "explanation": {
+        "en": "Baking the cake is just ONE sub-task inside the bigger main goal of planning the whole birthday party!",
+        "fa": "پختن کیک تنها یکی از زیرکارهای هدف بزرگ‌تر یعنی برنامه‌ریزی جشن تولد است!"
+      }
+    },
+    {
+      "id": "w2-q06",
+      "number": 6,
+      "levelGroup": 1,
+      "levelTitle": {
+        "en": "Everyday Chunking & Big-Picture Debuilding",
+        "fa": "تکه‌تکه‌سازی روزمره و دیدن تصویر بزرگ"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "If you fix a mistake inside the \"Baking the Cake\" sub-task, does it mess up how you write the \"Sending Invitations\" sub-task?",
+        "fa": "اگر اشتباهی را داخل زیرکار «پختن کیک» اصلاح کن، آیا زیرکار «فرستادن کارت دعوت» خراب می‌شود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yes — fixing anything breaks every other step",
+            "fa": "بله — اصلاح هر چیز باعث خراب شدن بقیه بخش‌ها می‌شود"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "No — decomposed modules work independently, so fixing one doesn't break the others",
+            "fa": "خیر — بخش‌های مستقل جدا کار می‌کنند، پس اصلاح یکی دیگری را خراب نمی‌کند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only if the cake is chocolate",
+            "fa": "فقط اگر کیک شکلاتی باشد"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Do invitations depend on the frosting recipe?",
+        "fa": "آیا فرستادن کارت دعوت به دستور پخت کیک وابسته است؟"
+      },
+      "explanation": {
+        "en": "Independent modules let you repair one piece safely without accidentally breaking the rest of your program!",
+        "fa": "بخش‌های مستقل به تو اجازه می‌دهند یک بخش را با خیال راحت درست کن بدون اینکه بقیه برنامه آسیب ببیند!"
+      }
+    },
+    {
+      "id": "w2-q07",
+      "number": 7,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Grouping & Finding Boundaries",
+        "fa": "دسته‌بندی و پیدا کردن مرز هر بخش‌ها"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Which 3 actions belong together under the sub-task header # Make Sandwich?",
+        "fa": "کدام ۳ کار با هم زیر تیتر # Make Sandwich قرار می‌گیرند؟"
+      },
+      "codeSnippet": "A) Slice cheese\nB) Wash apples\nC) Spread butter on bread\nD) Put cheese between bread",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A, B, and C",
+            "fa": "A، B و C"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A, C, and D (B belongs under # Prep Fruit)",
+            "fa": "A، C و D (گزینه B مربوط به # Prep Fruit است)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "B, C, and D",
+            "fa": "B، C و D"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Which single item is a fruit that doesn't go inside a cheese sandwich?",
+        "fa": "کدام مورد مربوط به شستن میوه است نه درست کردن ساندویچ؟"
+      },
+      "explanation": {
+        "en": "A, C, and D build the sandwich together, while washing apples belongs in a separate # Prep Fruit module!",
+        "fa": "موارد A، C و D همگی مربوط به ساندویچ هستند و شستن سیب در بخش جداگانه # Prep Fruit قرار می‌گیرد!"
+      }
+    },
+    {
+      "id": "w2-q08",
+      "number": 8,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Grouping & Finding Boundaries",
+        "fa": "دسته‌بندی و پیدا کردن مرز هر بخش‌ها"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "group",
+      "prompt": {
+        "en": "Sort these 4 Robot Pet actions into the right sub-module: Module 1 (Recharge) vs Module 2 (Play)!",
+        "fa": "این ۴ کار حیوان رباتی را در بخش درست دسته‌بندی کن: بخش ۱ (شارژ کردن) یا بخش ۲ (بازی)!"
+      },
+      "groupBuckets": [
+        {
+          "id": "recharge",
+          "label": {
+            "en": "Module 1: Recharge",
+            "fa": "بخش ۱: شارژ کردن"
+          }
+        },
+        {
+          "id": "play",
+          "label": {
+            "en": "Module 2: Play",
+            "fa": "بخش ۲: بازی"
+          }
+        }
+      ],
+      "groupItems": [
+        {
+          "id": "g1",
+          "label": {
+            "en": "Plug into wall outlet",
+            "fa": "وصل کردن دوشاخه به پریز"
+          },
+          "correctGroupId": "recharge"
+        },
+        {
+          "id": "g2",
+          "label": {
+            "en": "Wag tail",
+            "fa": "تکان دادن دم"
+          },
+          "correctGroupId": "play"
+        },
+        {
+          "id": "g3",
+          "label": {
+            "en": "Charge battery",
+            "fa": "شارژ کردن باتری"
+          },
+          "correctGroupId": "recharge"
+        },
+        {
+          "id": "g4",
+          "label": {
+            "en": "Bark at mail carrier",
+            "fa": "پارس کردن برای پستچی"
+          },
+          "correctGroupId": "play"
+        }
+      ],
+      "hint": {
+        "en": "Power-cord steps go in Recharge; silly dog actions go in Play!",
+        "fa": "کارهای برقی در بخش شارژ و کارهای بامزه در بخش بازی قرار می‌گیرند!"
+      },
+      "explanation": {
+        "en": "Plug in & Charge battery belong in Recharge; Wag tail & Bark belong in Play — crisp module grouping!",
+        "fa": "وصل کردن دوشاخه و شارژ باتری برای بخش شارژ، و تکان دادن دم و پارس کردن برای بخش بازی هستند!"
+      }
+    },
+    {
+      "id": "w2-q09",
+      "number": 9,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Grouping & Finding Boundaries",
+        "fa": "دسته‌بندی و پیدا کردن مرز هر بخش‌ها"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "If a sub-task header says # Prepare Pizza Crust, where should \"Spread tomato sauce\" go?",
+        "fa": "اگر تیتر زیرکار # Prepare Pizza Crust باشد، کار «پخش کردن سس گوجه‌فرنگی» کجا باید قرار بگیرد؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Inside a separate module like # Add Toppings",
+            "fa": "در یک بخش جداگانه مثل # Add Toppings"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Inside # Prepare Pizza Crust while mixing dry flour",
+            "fa": "داخل # Prepare Pizza Crust هنگام مخلوط کردن آرد خشک"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Inside # Wash Dishes",
+            "fa": "داخل # Wash Dishes"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Crust is ONLY the dough! Sauce starts the toppings stage.",
+        "fa": "خمیر فقط مربوط به نان پیتزا است؛ سس شروع مرحله مواد روی پیتزا است!"
+      },
+      "explanation": {
+        "en": "Keeping # Prepare Pizza Crust strictly for dough and # Add Toppings for sauce/cheese creates clean module boundaries!",
+        "fa": "جدا نگه داشتن خمیر از سس و پنیر باعث می‌شود مرز هر بخش کاملاً روشن و تمیز بماند!"
+      }
+    },
+    {
+      "id": "w2-q10",
+      "number": 10,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Grouping & Finding Boundaries",
+        "fa": "دسته‌بندی و پیدا کردن مرز هر بخش‌ها"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "What should you do if a sub-task is STILL too big and complicated (for example: # Build Rocket)?",
+        "fa": "اگر یک زیرکار هنوز خیلی بزرگ و پیچیده باشد (مثلاً # Build Rocket)، چه کار باید کرد؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Give up and stop building",
+            "fa": "تسلیم شو و ساختن را رها کن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Decompose it again into even smaller sub-tasks like # Build Engine and # Build Wings",
+            "fa": "آن را دوباره به زیرکارهای کوچک‌تر مثل # Build Engine و # Build Wings بشکن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Rename it # Small Task and hope it shrinks",
+            "fa": "اسمش را بگذار # Small Task به امید اینکه کوچک شود"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "You can keep splitting big boxes into smaller boxes until every piece feels simple!",
+        "fa": "می‌توانی جعبه‌های بزرگ را باز هم به جعبه‌های کوچک‌تر تقسیم کن تا هر بخش ساده شود!"
+      },
+      "explanation": {
+        "en": "Decomposition works layer by layer! Split any big sub-task again until every chunk is easy to handle.",
+        "fa": "تجزیه مسئله چندلایه است! هر بخش بزرگ را دوباره تقسیم کن تا کاملاً ساده و روشن شود."
+      }
+    },
+    {
+      "id": "w2-q11",
+      "number": 11,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Grouping & Finding Boundaries",
+        "fa": "دسته‌بندی و پیدا کردن مرز هر بخش‌ها"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Compare Method 1 (one giant list of 20 random steps) vs Method 2 (three modules: # Hygiene, # Breakfast, # Pack Backpack). Which makes it easier to check if you forgot your homework?",
+        "fa": "روش ۱ (یک فهرست شلوغ ۲۰ مرحله‌ای) را با روش ۲ (سه بخش: # Hygiene، # Breakfast، # Pack Backpack) مقایسه کن. کدام روش پیدا کردن اینکه تکلیفت جا مانده را آسان‌تر می‌کند؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Method 1 — reading all 20 mixed lines is faster",
+            "fa": "روش ۱ — خواندن همه ۲۰ خط درهم سریع‌تر است"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Method 2 — you only have to look inside # Pack Backpack",
+            "fa": "روش ۲ — فقط کافی است داخل بخش # Pack Backpack را چک کن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Both are exactly the same",
+            "fa": "هر دو دقیقاً مثل هم هستند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Which method lets you jump straight to the backpack steps?",
+        "fa": "در کدام روش می‌توانی مستقیم سراغ مرحله‌های کیف مدرسه برو؟"
+      },
+      "explanation": {
+        "en": "Method 2 saves loads of time! When tasks are grouped, debugging means inspecting just the relevant module.",
+        "fa": "روش ۲ کلی در وقت صرفه‌جویی می‌کند! وقتی کارها دسته‌بندی باشند، برای پیدا کردن خطا فقط سراغ بخش مربوطه می‌روی."
+      }
+    },
+    {
+      "id": "w2-q12",
+      "number": 12,
+      "levelGroup": 2,
+      "levelTitle": {
+        "en": "Grouping & Finding Boundaries",
+        "fa": "دسته‌بندی و پیدا کردن مرز هر بخش‌ها"
+      },
+      "tier": "warmup",
+      "points": 10,
+      "kind": "mcq",
+      "prompt": {
+        "en": "What is a \"module boundary\"?",
+        "fa": "منظور از «مرز هر بخش» (Module Boundary) چیست؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The clear dividing line where one sub-task ends and the next sub-task begins",
+            "fa": "خط جداکننده روشن که نشان می‌دهد یک زیرکار کجا تمام می‌شود و زیرکار بعدی کجا شروع می‌شود"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The plastic frame around a computer screen",
+            "fa": "قاب پلاستیکی دور صفحه نمایش"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A secret password that locks your code",
+            "fa": "یک رمز عبور برای قفل کردن کدها"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Think of the fence between your bedroom and your kitchen!",
+        "fa": "مثل دیوار یا خط جداکننده بین اتاق خواب و آشپزخانه!"
+      },
+      "explanation": {
+        "en": "A module boundary marks clearly where one sub-task finishes and another begins so responsibilities never get tangled.",
+        "fa": "مرز هر بخش دقیقاً مشخص می‌کند هر زیرکار کجا تمام می‌شود و زیرکار بعدی از کجا آغاز می‌شود."
+      }
+    },
+    {
+      "id": "w2-q13",
+      "number": 13,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Modular Thinking & Reusable Sub-routines",
+        "fa": "فکر کردن به بخش‌های کوچک و قابل‌استفاده دوباره"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "In a video game, your character must Jump over a river, Jump over a hurdle, and Jump onto a platform. Instead of rewriting those 5 jump steps 3 times, what should you do?",
+        "fa": "در یک بازی ویدیویی شخصیت تو باید از روی رودخانه، مانع و سکو بپرد. به‌جای اینکه ۵ خط کد پریدن را ۳ بار کپی کن، چه کار هوشمندانه‌ای باید انجام بده؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Create one reusable Jump sub-routine (function) and call it whenever needed",
+            "fa": "یک زیربرنامه (تابع) قابل‌استفاده مجدد به نام Jump بسازید و هر وقت لازم شد صدایش بزن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Type all 5 lines 50 times just to be safe",
+            "fa": "برای اطمینان آن ۵ خط را ۵۰ بار تایپ کن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Remove jumping from the game completely",
+            "fa": "پریدن را کلاً از بازی حذف کن"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Write once, reuse many times!",
+        "fa": "یک بار بنویس، بارها استفاده کن!"
+      },
+      "explanation": {
+        "en": "Building one reusable sub-routine keeps your game tiny, tidy, and easy to upgrade everywhere at once!",
+        "fa": "ساخت یک زیربرنامه قابل‌استفاده مجدد کد را تمیز، کوتاه و سریع قابل‌ویرایش نگه می‌دارد!"
+      }
+    },
+    {
+      "id": "w2-q14",
+      "number": 14,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Modular Thinking & Reusable Sub-routines",
+        "fa": "فکر کردن به بخش‌های کوچک و قابل‌استفاده دوباره"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "A sub-routine Wash_Hands() has 4 steps (Turn on water → Soap → Rinse → Dry). If you call Wash_Hands() 3 times, how many total steps get executed?",
+        "fa": "زیربرنامه Wash_Hands() شامل ۴ مرحله است. اگر آن را ۳ بار در برنامه صدا بزن، در مجموع چند مرحله اجرا می‌شود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "7 steps",
+            "fa": "۷ مرحله"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "12 steps (4 steps × 3 calls)",
+            "fa": "۱۲ مرحله (۴ مرحله × ۳ بار اجرا)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "4 steps",
+            "fa": "۴ مرحله"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Multiply the steps inside ONE call by how many times you call it!",
+        "fa": "تعداد مرحله‌های یک بار اجرا را در تعداد دفعات اجرا ضرب کن!"
+      },
+      "explanation": {
+        "en": "4 × 3 = 12 total steps — while your main script only needed 3 clean lines!",
+        "fa": "۴ ضربدر ۳ می‌شود ۱۲ مرحله — در حالی که در برنامه اصلی فقط ۳ خط تمیز نوشتید!"
+      }
+    },
+    {
+      "id": "w2-q15",
+      "number": 15,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Modular Thinking & Reusable Sub-routines",
+        "fa": "فکر کردن به بخش‌های کوچک و قابل‌استفاده دوباره"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Why is creating reusable sub-routines better than copying and pasting the same 10 lines everywhere?",
+        "fa": "چرا ساختن زیربرنامه‌های قابل‌استفاده مجدد بهتر از کپی کردن همان ۱۰ خط کد در همه‌جای برنامه است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It saves time, keeps code tidy, and you only have to fix a bug ONCE inside the sub-routine",
+            "fa": "در وقت صرفه‌جویی می‌کند، کد مرتب می‌ماند و برای رفع باگ فقط یک‌بار داخل زیربرنامه را اصلاح می‌کنی"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Computers refuse to read copied text",
+            "fa": "کامپیوترها متن کپی‌شده را نمی‌خوانند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Sub-routines automatically make your screen brighter",
+            "fa": "زیربرنامه‌ها نور صفحه نمایش را بیشتر می‌کنند"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Imagine finding a bug in 1 place instead of hunting through 10 pasted copies!",
+        "fa": "تصور کن یک باگ را فقط در یک جا اصلاح کن به‌جای ۱۰ جای مختلف!"
+      },
+      "explanation": {
+        "en": "Fixing a bug once inside a shared sub-routine instantly fixes every single place that calls it!",
+        "fa": "رفع یک باگ در زیربرنامه مشترک، همان لحظه همه جاهایی که از آن استفاده کرده‌اند را درست می‌کند!"
+      }
+    },
+    {
+      "id": "w2-q16",
+      "number": 16,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Modular Thinking & Reusable Sub-routines",
+        "fa": "فکر کردن به بخش‌های کوچک و قابل‌استفاده دوباره"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Look at these two Robot Chef sub-routines: Prep_Vegetables() and Cook_Soup(). Which must run FIRST in the main sequence?",
+        "fa": "دو زیربرنامه آشپز رباتی را ببین: Prep_Vegetables() و Cook_Soup(). کدام یک باید اول اجرا شود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Cook_Soup() first",
+            "fa": "اول Cook_Soup()"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Prep_Vegetables() first so ingredients are ready for the pot",
+            "fa": "اول Prep_Vegetables() تا مواد اولیه برای قابلمه آماده شوند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Run neither one",
+            "fa": "هیچ‌کدام را اجرا نکن"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Can the robot boil vegetables before washing and chopping them?",
+        "fa": "آیا ربات می‌تواند سبزی‌ها را قبل از شستن و خرد کردن بپزد؟"
+      },
+      "explanation": {
+        "en": "Modules still follow execution order! Prep_Vegetables() must finish before Cook_Soup() begins.",
+        "fa": "بخش‌ها هم همچنان از ترتیب اجرا پیروی می‌کنند! اول آماده‌سازی سبزی‌ها و بعد پخت سوپ."
+      }
+    },
+    {
+      "id": "w2-q17",
+      "number": 17,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Modular Thinking & Reusable Sub-routines",
+        "fa": "فکر کردن به بخش‌های کوچک و قابل‌استفاده دوباره"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Sub-Routine A takes 3 steps and Sub-Routine B takes 4 steps. If the main program runs Sub-Routine B, then Sub-Routine A, how many total steps happen?",
+        "fa": "زیربرنامه A دارای ۳ مرحله و زیربرنامه B دارای ۴ مرحله است. اگر برنامه ابتدا B و سپس A را اجرا کند، در کل چند مرحله انجام می‌شود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "7 steps in total",
+            "fa": "در مجموع ۷ مرحله"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "12 steps in total",
+            "fa": "در مجموع ۱۲ مرحله"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "1 step in total",
+            "fa": "در مجموع ۱ مرحله"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Add the steps from B (4) and A (3) together!",
+        "fa": "مرحله‌های B (۴) و A (۳) را با هم جمع بزن!"
+      },
+      "explanation": {
+        "en": "4 + 3 = 7 steps total! Just like addition, changing module order doesn't change the sum of steps.",
+        "fa": "۴ + ۳ = ۷ مرحله! جابه‌جا کردن دو بخش مجموع تعداد مرحله‌ها را تغییر نمی‌دهد."
+      }
+    },
+    {
+      "id": "w2-q18",
+      "number": 18,
+      "levelGroup": 3,
+      "levelTitle": {
+        "en": "Modular Thinking & Reusable Sub-routines",
+        "fa": "فکر کردن به بخش‌های کوچک و قابل‌استفاده دوباره"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "In Python code, which symbol starts a comment that labels and decomposes different sections of your program?",
+        "fa": "در کد پایتون، کدام نماد برای نوشتن یادداشت (Comment) و تیترگذاری بخش‌های مختلف کد استفاده می‌شود؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The dollar sign ($)",
+            "fa": "نماد دلار ($)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The hashtag symbol (#)",
+            "fa": "نماد هشتگ (#)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The percent symbol (%)",
+            "fa": "نماد درصد (%)"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Peek at the starter comments in our main.py editor!",
+        "fa": "به خط‌های توضیح در ابتدای ویرایشگر main.py نگاه کن!"
+      },
+      "explanation": {
+        "en": "Python ignores everything after # on a line, making # perfect for clean module headers like # Module A: Fueling!",
+        "fa": "پایتون متن بعد از # را نادیده می‌گیرد، پس برای تیترگذاری بخش‌ها مثل # Module A عالی است!"
+      }
+    },
+    {
+      "id": "w2-q19",
+      "number": 19,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Structuring Code & Top-Down Design",
+        "fa": "ساختاردهی کد و طراحی از بالا به پایین"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "What is \"Top-Down Design\"?",
+        "fa": "منظور از «طراحی از بالا به پایین» (Top-Down Design) چیست؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Starting with the big goal at the top, breaking it into main modules, then filling in the small step-by-step details underneath",
+            "fa": "شروع از هدف بزرگ در بالا، شکستن آن به بخش‌های اصلی، و سپس پر کردن جزئیات کوچک زیر هر بخش"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Writing tiny random lines first with zero plan",
+            "fa": "نوشتن خط‌های تصادفی و کوچک بدون هیچ نقشه‌ای"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Flipping your monitor upside down while coding",
+            "fa": "برعکس کردن صفحه نمایش هنگام کدنویسی"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Big picture first → Medium modules → Small details!",
+        "fa": "اول تصویر بزرگ ← بعد بخش‌های اصلی ← در آخر جزئیات کوچک!"
+      },
+      "explanation": {
+        "en": "Top-Down Design keeps big projects crystal clear by planning the main modules before coding tiny details.",
+        "fa": "طراحی از بالا به پایین باعث می‌شود قبل از ورود به جزئیات، نقشه کل برنامه را کاملاً شفاف ببین."
+      }
+    },
+    {
+      "id": "w2-q20",
+      "number": 20,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Structuring Code & Top-Down Design",
+        "fa": "ساختاردهی کد و طراحی از بالا به پایین"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Commander Astro-Cat needs the missing header for Module 2. Which option fits right between Fuel Rocket and Launch Rocket?",
+        "fa": "کاپیتان پیشی‌فضایی تیتر جاافتاده بخش ۲ را لازم دارد. کدام گزینه دقیقاً بین سوخت‌گیری و پرتاب قرار می‌گیرد؟"
+      },
+      "codeSnippet": "# Module 1: Fuel Rocket\n# Module 2: ???\n# Module 3: Launch Rocket",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Eat Lunch",
+            "fa": "ناهار خوردن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Board Astronauts",
+            "fa": "سوار کردن فضانوردها"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Build a House",
+            "fa": "ساختن یک خانه"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Who needs to safely get inside the fueled rocket before blastoff?",
+        "fa": "قبل از پرتاب موشک، چه کسانی باید سوار کابین شوند؟"
+      },
+      "explanation": {
+        "en": "Module 2: Board Astronauts! The crew boards safely after fueling and before ignition.",
+        "fa": "بخش ۲: سوار کردن فضانوردها! خدمه بعد از سوخت‌گیری و قبل از پرتاب سوار می‌شوند."
+      }
+    },
+    {
+      "id": "w2-q21",
+      "number": 21,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Structuring Code & Top-Down Design",
+        "fa": "ساختاردهی کد و طراحی از بالا به پایین"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "Read this Python outline. If you want to add a step to crack 2 eggs into the bowl, under which # Part header does it belong?",
+        "fa": "به این کد پایتون نگاه کن. اگر بخواهید مرحله شکستن ۲ تخم‌مرغ در کاسه را اضافه کن، زیر کدام تیتر قرار می‌گیرد؟"
+      },
+      "codeSnippet": "# Part 1: Gather Ingredients\nsugar = 2\nflour = 3\n# Part 2: Mix Batter\nbowl = sugar + flour",
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Under # Part 1: Gather Ingredients",
+            "fa": "زیر # Part 1: Gather Ingredients"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Under # Part 2: Mix Batter",
+            "fa": "زیر # Part 2: Mix Batter"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Delete both headers completely",
+            "fa": "هر دو تیتر را پاک کن"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Cracking eggs directly INTO the bowl is part of mixing the batter!",
+        "fa": "شکستن تخم‌مرغ داخل کاسه جزو مرحله مخلوط کردن خمیر است!"
+      },
+      "explanation": {
+        "en": "It belongs cleanly under # Part 2: Mix Batter right beside bowl = sugar + flour!",
+        "fa": "دقیقاً زیر # Part 2: Mix Batter کنار متغیر bowl قرار می‌گیرد!"
+      }
+    },
+    {
+      "id": "w2-q22",
+      "number": 22,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Structuring Code & Top-Down Design",
+        "fa": "ساختاردهی کد و طراحی از بالا به پایین"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "order",
+      "prompt": {
+        "en": "Order these 3 rocket cabin sub-tasks from FIRST to LAST right before blastoff:",
+        "fa": "این ۳ زیرکار آماده کردن کابین موشک را از اول تا آخر به ترتیب درست بچینید:"
+      },
+      "orderItems": [
+        {
+          "id": "O",
+          "label": {
+            "en": "Check_Oxygen()",
+            "fa": "Check_Oxygen() — بررسی اکسیژن"
+          }
+        },
+        {
+          "id": "L",
+          "label": {
+            "en": "Close_AirLock()",
+            "fa": "Close_AirLock() — بستن در کابین"
+          }
+        },
+        {
+          "id": "E",
+          "label": {
+            "en": "Test_Engines()",
+            "fa": "Test_Engines() — آزمایش موتورها"
+          }
+        }
+      ],
+      "correctOrder": [
+        "E",
+        "O",
+        "L"
+      ],
+      "hint": {
+        "en": "Test the engines first, check cabin oxygen second, and seal the airlock last!",
+        "fa": "اول موتورها را تست کن، دوم اکسیژن را چک کن و آخر در هوا‌بند را ببندید!"
+      },
+      "explanation": {
+        "en": "Test_Engines() → Check_Oxygen() → Close_AirLock()! Always verify hardware and air before sealing the hatch.",
+        "fa": "Test_Engines() ← Check_Oxygen() ← Close_AirLock()! همیشه قبل از قفل کردن در، موتور و اکسیژن را چک کن."
+      }
+    },
+    {
+      "id": "w2-q23",
+      "number": 23,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Structuring Code & Top-Down Design",
+        "fa": "ساختاردهی کد و طراحی از بالا به پایین"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "If a programmer names a sub-routine Do_Stuff(), why is that bad decomposition practice?",
+        "fa": "اگر برنامه‌نویسی نام یک زیربرنامه را Do_Stuff() («انجام کارها») بگذارد، چرا این روش بدی است؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Python crashes on underscores",
+            "fa": "پایتون با خط تیره زیرین (_) خطا می‌دهد"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Because the name isn't descriptive — good module names say exactly what task they do (like Check_Fuel_Levels())",
+            "fa": "چون نام گویا نیست — نام خوب دقیقاً می‌گوید آن بخش چه کاری انجام می‌دهد (مثل Check_Fuel_Levels())"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Short names make rockets fly sideways",
+            "fa": "نام‌های کوتاه باعث می‌شوند موشک کج پرواز کند"
+          }
+        }
+      ],
+      "correctOptionId": "b",
+      "hint": {
+        "en": "Could a teammate guess what Do_Stuff() does without reading every line?",
+        "fa": "آیا هم‌تیمی تو بدون خواندن همه خط‌ها می‌تواند حدس بزند Do_Stuff() چه کار می‌کند؟"
+      },
+      "explanation": {
+        "en": "Clear names like Check_Fuel_Levels() make modular code readable like a table of contents!",
+        "fa": "نام‌های روشن مثل Check_Fuel_Levels() باعث می‌شوند کد تو مثل فهرست یک کتاب خوانا باشد!"
+      }
+    },
+    {
+      "id": "w2-q24",
+      "number": 24,
+      "levelGroup": 4,
+      "levelTitle": {
+        "en": "Structuring Code & Top-Down Design",
+        "fa": "ساختاردهی کد و طراحی از بالا به پایین"
+      },
+      "tier": "stretch",
+      "points": 15,
+      "kind": "mcq",
+      "prompt": {
+        "en": "True or False: When you decompose a problem, every sub-task must be the exact same size.",
+        "fa": "درست یا غلط: وقتی مسئله‌ای را تجزیه می‌کنی، همه زیرکارها حتماً باید دقیقاً هم‌اندازه باشند."
+      },
+      "options": [
+        {
+          "id": "true",
+          "label": {
+            "en": "True — every module must have the exact same line count",
+            "fa": "درست — همه بخش‌ها باید دقیقاً تعداد خط برابر داشته باشند"
+          }
+        },
+        {
+          "id": "false",
+          "label": {
+            "en": "False — some sub-tasks take 2 steps and others take 10, as long as each handles one clear sub-goal",
+            "fa": "غلط — یک زیرکار ممکن است ۲ مرحله و دیگری ۱۰ مرحله باشد؛ مهم داشتن یک هدف روشن است"
+          }
+        }
+      ],
+      "correctOptionId": "false",
+      "hint": {
+        "en": "Does putting on a helmet take the same number of steps as fueling a giant rocket?",
+        "fa": "آیا پوشیدن کلاه فضانوردی دقیقاً هم‌اندازه سوخت‌گیری یک موشک غول‌پیکر طول می‌کشد؟"
+      },
+      "explanation": {
+        "en": "False! Good modules are grouped by PURPOSE (one clear sub-goal), not identical length.",
+        "fa": "غلط! بخش خوب بر اساس «هدف واحد» ساخته می‌شود، نه تعداد خط برابر."
+      }
+    },
+    {
+      "id": "w2-q25",
+      "number": 25,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "order",
+      "prompt": {
+        "en": "Module A (Rocket Assembly & Fueling): Order these 3 sub-steps from FIRST to LAST:",
+        "fa": "بخش A (ساخت و سوخت‌گیری موشک): این ۳ مرحله را از اول تا آخر مرتب کن:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Attach Booster Rockets",
+            "fa": "وصل کردن موشک‌های کمکی (بوسترها)"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Fill Liquid Fuel Tank",
+            "fa": "پر کردن مخزن سوخت مایع"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Inspect Rocket Frame",
+            "fa": "بازرسی بدنه اصلی موشک"
+          }
+        }
+      ],
+      "correctOrder": [
+        "C",
+        "A",
+        "B"
+      ],
+      "hint": {
+        "en": "Inspect the frame first, attach boosters second, and fill liquid fuel last!",
+        "fa": "اول بدنه را چک کن، دوم بوسترها را وصل کن و در آخر مخزن سوخت را پر کن!"
+      },
+      "explanation": {
+        "en": "1. Inspect Rocket Frame → 2. Attach Booster Rockets → 3. Fill Liquid Fuel Tank!",
+        "fa": "۱. بازرسی بدنه ← ۲. وصل کردن بوسترها ← ۳. پر کردن مخزن سوخت!"
+      }
+    },
+    {
+      "id": "w2-q26",
+      "number": 26,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "order",
+      "prompt": {
+        "en": "Module B (Astronaut Prep & Life Support): Order these 3 sub-steps from FIRST to LAST:",
+        "fa": "بخش B (آماده کردن فضانورد و پشتیبانی حیات): این ۳ مرحله را از اول تا آخر مرتب کن:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Lock Cabin Door",
+            "fa": "قفل کردن در کابین"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Put On Spacesuits",
+            "fa": "پوشیدن لباس فضانوردی"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Run Oxygen Check",
+            "fa": "اجرای بررسی سیستم اکسیژن"
+          }
+        }
+      ],
+      "correctOrder": [
+        "B",
+        "C",
+        "A"
+      ],
+      "hint": {
+        "en": "Suit up first, verify oxygen second, and lock the cabin door last!",
+        "fa": "اول لباس فضانوردی بپوشید، دوم اکسیژن را چک کن و آخر در کابین را قفل کن!"
+      },
+      "explanation": {
+        "en": "1. Put On Spacesuits → 2. Run Oxygen Check → 3. Lock Cabin Door!",
+        "fa": "۱. پوشیدن لباس ← ۲. بررسی اکسیژن ← ۳. قفل کردن در کابین!"
+      }
+    },
+    {
+      "id": "w2-q27",
+      "number": 27,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "order",
+      "prompt": {
+        "en": "Module C (Launch Countdown & Ignition): Order these 3 sub-steps from FIRST to LAST:",
+        "fa": "بخش C (شمارش معکوس و پرتاب): این ۳ مرحله را از اول تا آخر مرتب کن:"
+      },
+      "orderItems": [
+        {
+          "id": "A",
+          "label": {
+            "en": "Start Engine Ignition",
+            "fa": "روشن کردن موتورهای موشک"
+          }
+        },
+        {
+          "id": "B",
+          "label": {
+            "en": "Final 10-Second Countdown",
+            "fa": "شمارش معکوس ۱۰ ثانیه‌ای"
+          }
+        },
+        {
+          "id": "C",
+          "label": {
+            "en": "Release Launch Clamps",
+            "fa": "آزاد کردن گیره‌های سکوی پرتاب"
+          }
+        }
+      ],
+      "correctOrder": [
+        "B",
+        "A",
+        "C"
+      ],
+      "hint": {
+        "en": "Countdown → Ignite engines → Release clamps so the rocket lifts off cleanly!",
+        "fa": "شمارش معکوس ← روشن کردن موتور ← آزاد کردن گیره‌ها!"
+      },
+      "explanation": {
+        "en": "1. Final 10-Second Countdown → 2. Start Engine Ignition → 3. Release Launch Clamps! LIFTOFF!",
+        "fa": "۱. شمارش معکوس ← ۲. روشن کردن موتورها ← ۳. آزاد کردن گیره‌ها! پرتاب موفق!"
+      }
+    },
+    {
+      "id": "w2-q28",
+      "number": 28,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "mcq",
+      "prompt": {
+        "en": "If Commander Astro-Cat ran Module A (Fueling) and Module C (Ignition), but completely forgot Module B (Astronaut Prep), what catastrophe happens?",
+        "fa": "اگر کاپیتان پیشی‌فضایی بخش A (سوخت‌گیری) و بخش C (پرتاب) را اجرا کند اما بخش B (آماده کردن فضانورد) را فراموش کند، چه فاجعه‌ای رخ می‌دهد؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The rocket launches empty or without life support and spacesuits set up for the crew!",
+            "fa": "موشک بدون سرنشین یا بدون سیستم اکسیژن و لباس فضانوردی به فضا پرتاب می‌شود!"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The rocket flies twice as fast and makes free cookies",
+            "fa": "موشک دو برابر سریع‌تر می‌رود و کلوچه رایگان می‌پزد"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Nothing goes wrong at all",
+            "fa": "هیچ مشکلی پیش نمی‌آید"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Check what lives inside Module B: spacesuits, oxygen check, and cabin door!",
+        "fa": "یادت بیاور داخل بخش B چه چیزهایی بود: لباس فضانوردی، اکسیژن و قفل در کابین!"
+      },
+      "explanation": {
+        "en": "Skipping an entire module breaks critical prerequisites — Module B keeps the astronauts safe during liftoff!",
+        "fa": "فراموش کردن کل یک بخش پیش‌نیازهای حیاتی را حذف می‌کند — بخش B جان خدمه را حفظ می‌کند!"
+      }
+    },
+    {
+      "id": "w2-q29",
+      "number": 29,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "code",
+      "useSpaceLaunchSim": true,
+      "prompt": {
+        "en": "Organize all 3 modules into a clean, decomposed Python outline using # Module A, # Module B, and # Module C headers and all 9 function calls!",
+        "fa": "هر ۳ بخش را در یک برنامه مرتب پایتون با تیترهای # Module A، # Module B و # Module C و هر ۹ دستور بنویس!"
+      },
+      "starterCode": "# --- MAIN SPACE LAUNCH PROGRAM ---\n\n# Module A: Rocket Assembly & Fueling\ninspect_rocket_frame()\nattach_booster_rockets()\n# Add fill_fuel_tanks()\n\n# Module B: Astronaut Prep & Life Support\nput_on_spacesuits()\n# Add check_oxygen_system() and lock_cabin_door()\n\n# Module C: Launch Countdown & Ignition\n# Add run_countdown(), ignite_engines(), release_clamps()\n",
+      "solutionCode": "# --- MAIN SPACE LAUNCH PROGRAM ---\n\n# Module A: Rocket Assembly & Fueling\ninspect_rocket_frame()\nattach_booster_rockets()\nfill_fuel_tanks()\n\n# Module B: Astronaut Prep & Life Support\nput_on_spacesuits()\ncheck_oxygen_system()\nlock_cabin_door()\n\n# Module C: Launch Countdown & Ignition\nrun_countdown()\nignite_engines()\nrelease_clamps()",
+      "astRules": {
+        "requiredComments": [
+          "Module A",
+          "Module B",
+          "Module C"
+        ],
+        "requiredCalls": [
+          "inspect_rocket_frame",
+          "attach_booster_rockets",
+          "fill_fuel_tanks",
+          "put_on_spacesuits",
+          "check_oxygen_system",
+          "lock_cabin_door",
+          "run_countdown",
+          "ignite_engines",
+          "release_clamps"
+        ],
+        "requiredCallOrder": [
+          "inspect_rocket_frame",
+          "attach_booster_rockets",
+          "fill_fuel_tanks",
+          "put_on_spacesuits",
+          "check_oxygen_system",
+          "lock_cabin_door",
+          "run_countdown",
+          "ignite_engines",
+          "release_clamps"
+        ],
+        "minLines": 9
+      },
+      "hint": {
+        "en": "Fill in the 3 missing commands under # Module A, # Module B, and # Module C!",
+        "fa": "فرمان‌های جاافتاده را زیر تیترهای # Module A، # Module B و # Module C کامل کن!"
+      },
+      "explanation": {
+        "en": "LIFTOFF! Your cleanly decomposed 3-module Python program launched Commander Astro-Cat straight into orbit!",
+        "fa": "پرتاب موفق! برنامه تمیز و بخش‌بندی‌شده تو کاپیتان پیشی‌فضایی را مستقیم به مدار زمین فرستاد!"
+      }
+    },
+    {
+      "id": "w2-q30",
+      "number": 30,
+      "levelGroup": 5,
+      "levelTitle": {
+        "en": "Solving the Main Challenge",
+        "fa": "حل کردن مأموریت اصلی"
+      },
+      "tier": "boss",
+      "points": 25,
+      "kind": "mcq",
+      "prompt": {
+        "en": "How did breaking the launch into 3 distinct modules help Commander Astro-Cat prevent total chaos compared to writing 100 unordered steps?",
+        "fa": "تقسیم پرتاب به ۳ بخش مشخص چگونه به کاپیتان پیشی‌فضایی کمک کرد از هرج‌ومرج در برابر ۱۰۰ مرحله به‌هم‌ریخته جلوگیری کند؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It turned a massive mission into 3 bite-sized chunks: fuel bugs stay in Module A, oxygen bugs stay in Module B — organized and easy to test!",
+            "fa": "مأموریت بزرگ را به ۳ بخش کوچک تبدیل کرد: خطای سوخت در بخش A و خطای اکسیژن در بخش B بررسی و اصلاح می‌شود!"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It hid all bugs so nobody could ever find them",
+            "fa": "همه باگ‌ها را پنهان کرد تا هیچ‌کس پیدایشان نکند"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It eliminated the need for a rocket completely",
+            "fa": "دیگر هیچ نیازی به موشک نبود"
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "hint": {
+        "en": "Think about how easy it is to inspect ONE module when a problem pops up!",
+        "fa": "فکر کن وقتی مشکلی پیش می‌آید، بررسی کردن فقط یک بخش چقدر ساده است!"
+      },
+      "explanation": {
+        "en": "Decomposition turns chaos into clarity! Now you're ready to launch the Ultimate Space Station Challenge and earn your Golden Badge!",
+        "fa": "تجزیه مسئله هرج‌ومرج را به نظم تبدیل می‌کند! حالا آماده هستی مأموریت اصلی پرتاب ایستگاه فضایی را انجام بدهی و نشان طلایی را بگیری!"
+      }
+    }
+  ]
+}
